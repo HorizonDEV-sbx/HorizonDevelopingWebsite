@@ -17,6 +17,7 @@
     if (p.accento) sez.style.setProperty("--accento", p.accento);
 
     var testo = el("div", "progetto-testo");
+    if (p.etichetta) testo.appendChild(el("p", "etichetta reveal", p.etichetta));
     testo.appendChild(el("h2", "reveal", p.nome));
     testo.appendChild(el("p", "frase reveal", p.frase));
     if (p.descrizione) testo.appendChild(el("p", "descrizione reveal", p.descrizione));

@@ -7,6 +7,7 @@
  * immagine:  file in assets/img/ (facoltativa)
  * icona:     true se l'immagine è un'icona quadrata invece di uno screenshot
  * nota:      testo piccolo facoltativo sotto i link
+ * etichetta: parola facoltativa mostrata sopra il nome (es. "Sperimentale")
  */
 window.PROGETTI = [
   {
@@ -34,6 +35,7 @@ window.PROGETTI = [
   {
     id: "horizon-os-tablet",
     nome: "Horizon OS Tablet",
+    etichetta: "Sperimentale",
     frase: "Horizon OS, ora anche sul tablet.",
     descrizione:
       "Per il Lenovo Tab M10 FHD Plus, basato su Ubuntu Touch 24.04 con l'interfaccia e lo stile di Horizon.",
@@ -46,7 +48,7 @@ window.PROGETTI = [
     accento: "#a52fcf",
     immagine: "horizon-os-tablet.jpg",
     alt: "La schermata home di Horizon OS Tablet",
-    nota: "In fase di prova: non ancora testato su un tablet reale.",
+    nota: "Progetto sperimentale: non ancora testato su un tablet reale. Usalo a tuo rischio.",
     link: [
       { testo: "Scopri di più", url: "https://github.com/HorizonDEV-sbx/Horizon-OS-Tablet" },
       { testo: "Release", url: "https://github.com/HorizonDEV-sbx/Horizon-OS-Tablet/releases" },
