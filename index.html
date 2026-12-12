@@ -3,43 +3,155 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Horizon Developing</title>
-  <meta name="description" content="Horizon Developing: Horizon OS, Horizon OS Tablet, Horizon Kinect, Horizon Workspace e Open Street GP.">
-  <meta property="og:title" content="Horizon Developing">
-  <meta property="og:description" content="Software pensato per stare insieme.">
-  <meta property="og:image" content="assets/img/logo-dark.png">
+  <title>Horizon Developing · Sviluppo software per clienti e progetti open source</title>
+  <meta name="description" content="Horizon Developing sviluppa applicazioni web, strumenti di produttività e prototipi per clienti, e pubblica progetti open source come Horizon OS, Horizon Kinect e Open Street GP.">
+  <link rel="canonical" href="https://horizondev-sbx.github.io/HorizonDevelopingWebsite/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Horizon Developing">
+  <meta property="og:title" content="Horizon Developing · Software pensato per stare insieme">
+  <meta property="og:description" content="Applicazioni e strumenti digitali per clienti e progetti open source: comunicazione, produttività, web ed esperienze interattive.">
+  <meta property="og:url" content="https://horizondev-sbx.github.io/HorizonDevelopingWebsite/">
+  <meta property="og:image" content="https://horizondev-sbx.github.io/HorizonDevelopingWebsite/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Il logo di Horizon Developing">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Horizon Developing · Software pensato per stare insieme">
+  <meta name="twitter:description" content="Applicazioni e strumenti digitali per clienti e progetti open source.">
+  <meta name="twitter:image" content="https://horizondev-sbx.github.io/HorizonDevelopingWebsite/assets/img/og-image.png">
+
   <meta name="theme-color" content="#f5f5f7">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+
   <header class="nav">
     <div class="nav-inner">
-      <a class="nav-logo" href="#top" aria-label="Horizon Developing, torna su">
+      <a class="nav-logo" href="#top">
         <img src="assets/img/favicon.png" alt="" width="22" height="22">
+        <span>Horizon Developing</span>
       </a>
-      <nav aria-label="Progetti"><ul id="nav-links"></ul></nav>
-      <a class="nav-gh" href="https://github.com/HorizonDEV-sbx" aria-label="Horizon Developing su GitHub">GitHub</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav-toggle-barre" aria-hidden="true"></span>
+        <span class="sr-only">Apri il menu</span>
+      </button>
+      <nav id="nav-menu" class="nav-menu" aria-label="Principale">
+        <ul>
+          <li><a href="#progetti">Progetti</a></li>
+          <li><a href="#chi-siamo">Chi siamo</a></li>
+          <li><a href="#servizi">Servizi</a></li>
+          <li><a href="#contatti">Contatti</a></li>
+          <li><a class="nav-esterno" href="https://github.com/HorizonDEV-sbx" rel="noopener">GitHub</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <img class="hero-logo reveal" src="assets/img/logo-dark.png" alt="Horizon" width="800" height="538">
-      <h1 class="reveal">Horizon Developing.</h1>
+  <main id="contenuto">
+    <section class="hero" id="top" aria-labelledby="hero-titolo">
+      <img class="hero-logo reveal" src="assets/img/logo-dark.png" alt="Logo Horizon: un mezzo sole nero sopra la scritta HORIZON" width="800" height="538">
+      <h1 id="hero-titolo" class="reveal">Horizon Developing</h1>
       <p class="hero-sub reveal">Software pensato per stare insieme.</p>
-      <a class="hero-scroll reveal" href="#progetti">Scopri i progetti</a>
+      <p class="hero-testo reveal">Sviluppiamo applicazioni e strumenti digitali per clienti e progetti open source: comunicazione, produttività, web ed esperienze interattive.</p>
+      <div class="hero-azioni reveal">
+        <a class="btn btn-primario" href="#progetti">Scopri i progetti</a>
+        <a class="btn btn-secondario" href="#contatti">Parliamone</a>
+      </div>
     </section>
 
-    <div id="progetti"></div>
+    <section id="progetti" class="sezione-progetti" aria-labelledby="progetti-titolo">
+      <div class="intestazione">
+        <p class="occhiello reveal">Open source</p>
+        <h2 id="progetti-titolo" class="reveal">Progetti</h2>
+        <p class="intestazione-testo reveal">Software che sviluppiamo e pubblichiamo apertamente su GitHub.</p>
+      </div>
+      <div id="elenco-progetti"></div>
+    </section>
+
+    <section id="chi-siamo" class="sezione sezione-chiaro" aria-labelledby="chi-siamo-titolo">
+      <div class="sezione-inner stretto">
+        <p class="occhiello reveal">Chi siamo</p>
+        <h2 id="chi-siamo-titolo" class="reveal">Software utile, chiaro e piacevole da usare.</h2>
+        <p class="testo-grande reveal">Horizon Developing nasce per costruire software utile, chiaro e piacevole da usare. Lavoriamo su prodotti digitali per clienti e sviluppiamo progetti open source che ci permettono di sperimentare, imparare e condividere.</p>
+        <p class="testo-grande reveal">Ogni progetto, commerciale o aperto, segue la stessa idea: partire da un bisogno reale, costruire una prima versione solida e migliorarla nel tempo.</p>
+      </div>
+    </section>
+
+    <section id="servizi" class="sezione" aria-labelledby="servizi-titolo">
+      <div class="sezione-inner">
+        <div class="intestazione">
+          <p class="occhiello reveal">Servizi</p>
+          <h2 id="servizi-titolo" class="reveal">Cosa possiamo costruire per te.</h2>
+        </div>
+        <ul class="servizi">
+          <li class="card-servizio reveal">
+            <span class="card-icona" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><rect x="3" y="4" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 8h18M8 21h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Applicazioni web</h3>
+            <p>Siti e applicazioni web veloci, responsive e facili da mantenere.</p>
+            <a class="link-freccia" href="#contatti">Parliamone</a>
+          </li>
+          <li class="card-servizio reveal">
+            <span class="card-icona" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><rect x="4" y="3" width="16" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 8.5l1.5 1.5L12.5 7M8 15h8M13.5 9.5H16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Strumenti di produttività</h3>
+            <p>Software per organizzare lavoro, note, attività e collaborazione.</p>
+            <a class="link-freccia" href="#contatti">Parliamone</a>
+          </li>
+          <li class="card-servizio reveal">
+            <span class="card-icona" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><path d="M12 3l2.6 5.6L20 9.3l-4 4 1 5.7-5-2.8-5 2.8 1-5.7-4-4 5.4-.7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Prototipi e prodotti digitali</h3>
+            <p>Prime versioni funzionanti per validare un'idea e trasformarla in un prodotto reale.</p>
+            <a class="link-freccia" href="#contatti">Parliamone</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contatti" class="sezione" aria-labelledby="contatti-titolo">
+      <div class="contatti reveal">
+        <p class="occhiello">Contatti</p>
+        <h2 id="contatti-titolo">Hai un progetto in mente?</h2>
+        <p class="testo-grande">Raccontaci cosa vuoi costruire. Possiamo aiutarti a trasformare un'idea in un sito, un'applicazione o un primo prototipo funzionante.</p>
+        <div class="hero-azioni">
+          <a class="btn btn-primario" href="mailto:horizon.developingitalia@protonmail.com">Scrivici</a>
+          <a class="btn btn-secondario-scuro" href="https://github.com/HorizonDEV-sbx" rel="noopener">GitHub</a>
+        </div>
+        <p class="contatti-email">oppure scrivi a <a href="mailto:horizon.developingitalia@protonmail.com">horizon.developingitalia@protonmail.com</a></p>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
-    <img src="assets/img/logo-dark.png" alt="" width="120" height="81">
-    <p>Tutti i progetti sono open source su <a href="https://github.com/HorizonDEV-sbx">GitHub</a>.</p>
-    <p class="footer-avviso"><strong>Attribuzione obbligatoria.</strong> È vietato distribuire, anche in parte o modificati, i software Horizon Developing senza attribuire il credito a Horizon Developing e senza indicare il link al progetto originale.</p>
-    <p class="footer-small">© <span id="anno"></span> Horizon Developing</p>
+    <div class="footer-inner">
+      <div class="footer-marchio">
+        <img src="assets/img/logo-dark.png" alt="" width="120" height="81">
+        <p class="footer-nome">Horizon Developing</p>
+        <p>Applicazioni e strumenti digitali per clienti e progetti open source.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Piè di pagina">
+        <ul>
+          <li><a href="#progetti">Progetti</a></li>
+          <li><a href="#chi-siamo">Chi siamo</a></li>
+          <li><a href="#servizi">Servizi</a></li>
+          <li><a href="#contatti">Contatti</a></li>
+          <li><a href="https://github.com/HorizonDEV-sbx" rel="noopener">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-note">
+      <p><strong>Progetti open source.</strong> Il codice dei nostri progetti è pubblico su GitHub. Se li ridistribuisci, anche in parte o modificati, devi sempre citare Horizon Developing come autore e indicare il link al progetto originale.</p>
+      <p>© <span id="anno">2026</span> Horizon Developing</p>
+    </div>
   </footer>
 
   <script src="js/projects.js"></script>

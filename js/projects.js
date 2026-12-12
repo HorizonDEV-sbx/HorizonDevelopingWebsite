@@ -2,12 +2,18 @@
  * I progetti mostrati nel sito, nell'ordine in cui compaiono.
  * Per aggiungere un progetto copia un blocco { ... }, cambia i testi e salva.
  *
+ * stato:     "disponibile"  → pulsante "Scopri il progetto"
+ *            "in-sviluppo"  → pulsante "Segui lo sviluppo"
+ *            "in-arrivo"    → testo "In arrivo" (non cliccabile)
+ * url:       pagina principale del progetto (usata dal pulsante)
+ * link:      link secondari facoltativi
  * tema:      "scuro" o "chiaro" (sfondo della sezione)
  * accento:   colore dei link della sezione
- * immagine:  file in assets/img/ (facoltativa)
- * icona:     true se l'immagine è un'icona quadrata invece di uno screenshot
- * nota:      testo piccolo facoltativo sotto i link
+ * immagine:  screenshot reale in assets/img/ (facoltativo) con il suo testo "alt"
+ * grafica:   composizione grafica da usare quando manca uno screenshot
+ *            ("workspace" o "strada"); non rappresenta l'interfaccia del prodotto
  * etichetta: parola facoltativa mostrata sopra il nome (es. "Sperimentale")
+ * nota:      testo piccolo facoltativo sotto i link
  */
 window.PROGETTI = [
   {
@@ -22,12 +28,13 @@ window.PROGETTI = [
       "App Store, aggiornamenti firmati, Cassaforte e VR Station.",
     ],
     versione: "0.3.3",
+    stato: "disponibile",
+    url: "https://horizondev-sbx.github.io/Horizon-OS/",
     tema: "scuro",
     accento: "#d97df5",
     immagine: "horizon-os.jpg",
-    alt: "Il desktop di Horizon OS",
+    alt: "Il desktop di Horizon OS con il tema viola, la barra delle app e il calendario",
     link: [
-      { testo: "Scopri di più", url: "https://horizondev-sbx.github.io/Horizon-OS/" },
       { testo: "Wiki", url: "https://horizondev-sbx.github.io/Horizon-OS-Wiki/" },
       { testo: "GitHub", url: "https://github.com/HorizonDEV-sbx/Horizon-OS" },
     ],
@@ -44,13 +51,14 @@ window.PROGETTI = [
       "Horizon Kinect e Horizon Account integrati.",
       "Aggiornamenti firmati come sul PC.",
     ],
+    stato: "in-sviluppo",
+    url: "https://github.com/HorizonDEV-sbx/Horizon-OS-Tablet",
     tema: "chiaro",
     accento: "#a52fcf",
     immagine: "horizon-os-tablet.jpg",
-    alt: "La schermata home di Horizon OS Tablet",
+    alt: "La schermata home di Horizon OS Tablet con la barra a pillola viola in basso",
     nota: "Progetto sperimentale: non ancora testato su un tablet reale. Usalo a tuo rischio.",
     link: [
-      { testo: "Scopri di più", url: "https://github.com/HorizonDEV-sbx/Horizon-OS-Tablet" },
       { testo: "Release", url: "https://github.com/HorizonDEV-sbx/Horizon-OS-Tablet/releases" },
     ],
   },
@@ -66,12 +74,13 @@ window.PROGETTI = [
       "Si aggiorna da sola.",
     ],
     versione: "0.2.8",
+    stato: "disponibile",
+    url: "https://github.com/HorizonDEV-sbx/Horizon-Kinect",
     tema: "scuro",
     accento: "#2997ff",
     immagine: "horizon-kinect.jpg",
-    alt: "Un tablet usato come secondo schermo del PC",
+    alt: "Un tablet usato come secondo schermo di un PC con Horizon OS",
     link: [
-      { testo: "Scopri di più", url: "https://github.com/HorizonDEV-sbx/Horizon-Kinect" },
       { testo: "Scarica", url: "https://github.com/HorizonDEV-sbx/Horizon-Kinect/releases" },
     ],
   },
@@ -86,13 +95,14 @@ window.PROGETTI = [
       "Profili di azioni personalizzabili.",
       "Richieste firmate, anche fuori casa.",
     ],
+    stato: "disponibile",
+    url: "https://github.com/HorizonDEV-sbx/Horizon-Workspace",
     tema: "chiaro",
     accento: "#0066cc",
-    immagine: "horizon-workspace-icon.png",
-    icona: true,
-    alt: "L'icona di Horizon Workspace",
+    grafica: "workspace",
+    icona: "horizon-workspace-icon.png",
+    piattaforme: ["iPhone", "Apple Watch", "Android", "Wear OS"],
     link: [
-      { testo: "Scopri di più", url: "https://github.com/HorizonDEV-sbx/Horizon-Workspace" },
       { testo: "Scarica per Android", url: "https://github.com/HorizonDEV-sbx/Horizon-Workspace/releases" },
     ],
   },
@@ -107,8 +117,11 @@ window.PROGETTI = [
       "Android e iPhone, gratis e senza pubblicità.",
       "Fatto con Godot e OpenStreetMap.",
     ],
+    stato: "disponibile",
+    url: "https://github.com/HorizonDEV-sbx/open-street-gp",
     tema: "scuro",
     accento: "#ff6b3d",
+    grafica: "strada",
     link: [
       { testo: "Scarica l'ultima versione", url: "https://github.com/HorizonDEV-sbx/open-street-gp/releases/latest" },
     ],
