@@ -108,10 +108,15 @@ def main():
     precedente = leggi_precedente()
     modrinth = da_modrinth()
     cf_key = os.environ.get("CF_API_KEY", "").strip()
+    curseforge = None
     if cf_key:
-        curseforge = da_curseforge(cf_key)
+        try:
+            curseforge = da_curseforge(cf_key)
+        except Exception as errore:  # chiave non valida o non ancora approvata, API non raggiungibile…
+            print(f"::warning::CurseForge non leggibile ({errore}): mantengo i progetti CurseForge già presenti.", file=sys.stderr)
     else:
         print("CF_API_KEY non impostata: mantengo i progetti CurseForge già presenti.", file=sys.stderr)
+    if curseforge is None:
         curseforge = [{k: v for k, v in p.items() if k != "modrinth"} for p in precedente.get("progetti", []) if p.get("curseforge")]
     progetti = unisci(modrinth, curseforge)
     # Più recenti prima dentro ogni tipo

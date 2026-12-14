@@ -378,3 +378,27 @@ h1, h2, h3 { text-wrap: balance; }
   .supporto-info { padding: 24px 20px 18px; }
 }
 .intestazione-link a { color: var(--arancio); }
+
+/* Progetti non supportati */
+.games-hero-basso { min-height: 0; padding: 100px 22px 110px; }
+.games-hero-basso .hero-testo { max-width: 680px; }
+.stretto-elenco { max-width: 760px; }
+.titolo-medio { font-size: clamp(28px, 3.6vw, 40px) !important; text-align: center; }
+.elenco-non-supportati { list-style: none; padding: 0; margin: 36px 0 0; display: grid; gap: 12px; }
+.riga-non-supportato {
+  display: flex; align-items: center; gap: 16px; background: var(--bianco);
+  border-radius: 18px; padding: 16px 20px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+.riga-non-supportato .card-game-icona { width: 48px; height: 48px; border-radius: 12px; flex: none; }
+.riga-testo { flex: 1; min-width: 0; }
+.riga-testo h3 { margin: 0; font-size: 19px; line-height: 1.25; }
+.riga-testo p { margin: 2px 0 0; font-size: 14px; color: var(--testo-2); }
+.badge-no {
+  flex: none; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+  color: #8a1c1c; background: #fdecec; border: 1px solid #f5c2c2; padding: 4px 10px; border-radius: 980px;
+}
+.nota-pagina { margin: 32px 0 0; font-size: 15px; color: var(--testo-2); text-align: center; }
+.nota-pagina a { color: var(--arancio); }
+.link-non-supportato { color: var(--testo-2) !important; }
+.contatti-email a[href="games-non-supportati.html"] { color: var(--arancio-chiaro); }
+@media (max-width: 480px) { .badge-no { display: none; } }

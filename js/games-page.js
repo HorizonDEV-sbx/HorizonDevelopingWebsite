@@ -13,7 +13,7 @@
     var unito = {};
     Object.keys(a).forEach(function (k) { unito[k] = a[k]; });
     if (m) {
-      Object.keys(m).forEach(function (k) { if (m[k]) unito[k] = m[k]; });
+      Object.keys(m).forEach(function (k) { if (m[k] !== undefined && m[k] !== "") unito[k] = m[k]; });
       delete manuali[chiave(a.nome)];
     }
     return unito;
@@ -56,6 +56,28 @@
     a.href = "mailto:" + email;
     a.textContent = email;
   });
+
+  var NON_SUPPORTATI = "games-non-supportati.html";
+
+  /* Sottopagina dei progetti non supportati */
+  var listaNo = document.getElementById("elenco-non-supportati");
+  if (listaNo) {
+    elenco.filter(function (g) { return g.supportato === false; }).forEach(function (g) {
+      var li = el("li", "riga-non-supportato reveal");
+      if (g.icona) {
+        var ic = el("img", "card-game-icona");
+        ic.src = g.icona; ic.alt = ""; ic.width = 48; ic.height = 48; ic.loading = "lazy";
+        ic.addEventListener("error", function () { ic.remove(); });
+        li.appendChild(ic);
+      }
+      var t = el("div", "riga-testo");
+      t.appendChild(el("h3", null, g.nome));
+      t.appendChild(el("p", null, g.tipo ? g.tipo.charAt(0).toUpperCase() + g.tipo.slice(1) : ""));
+      li.appendChild(t);
+      li.appendChild(el("span", "badge-no", "Non supportato"));
+      listaNo.appendChild(li);
+    });
+  }
 
   var griglia = document.getElementById("elenco-games");
   if (!griglia) return;
@@ -100,9 +122,16 @@
       a.setAttribute("aria-label", g.nome + " su " + l[0]);
       azioni.appendChild(a);
     });
-    var s = el("a", "link-freccia", "Chiedi supporto");
-    s.href = mailSupporto(g.nome);
-    s.setAttribute("aria-label", "Chiedi supporto per " + g.nome + " via email");
+    var s;
+    if (g.supportato === false) {
+      s = el("a", "link-freccia link-non-supportato", "Supporto non disponibile");
+      s.href = NON_SUPPORTATI;
+      s.setAttribute("aria-label", g.nome + ": supporto non disponibile, scopri perché");
+    } else {
+      s = el("a", "link-freccia", "Chiedi supporto");
+      s.href = mailSupporto(g.nome);
+      s.setAttribute("aria-label", "Chiedi supporto per " + g.nome + " via email");
+    }
     azioni.appendChild(s);
     card.appendChild(azioni);
 

@@ -34,6 +34,10 @@ pubblicati da HorizonDev su [Modrinth](https://modrinth.com/user/HorizonDev) e
   **Settings → Secrets and variables → Actions** come secret `CF_API_KEY`. Senza chiave, i progetti
   CurseForge già presenti restano, ma quelli nuovi pubblicati solo su CurseForge non compaiono.
 
+I progetti non certificati **Made by Horizon** sono segnati in [`js/games.js`](js/games.js) con
+`supportato: false`: al posto di "Chiedi supporto" mostrano "Supporto non disponibile" e compaiono nella
+pagina [`games-non-supportati.html`](games-non-supportati.html).
+
 I progetti nuovi appaiono con la descrizione originale della piattaforma. Per tradurla in italiano
 aggiungi il progetto in [`js/games.js`](js/games.js) con lo stesso nome.
 
@@ -42,6 +46,7 @@ aggiungi il progetto in [`js/games.js`](js/games.js) con lo stesso nome.
 ```
 index.html          homepage: apertura, progetti, For The Games, chi siamo, servizi, contatti
 games.html          pagina Horizon For The Games: shader, mod e supporto via email
+games-non-supportati.html  progetti non certificati Made by Horizon, senza supporto
 css/style.css       stile
 js/projects.js      elenco dei progetti (l'unico file da toccare per i progetti)
 js/games-dati.js    elenco di shader e mod (generato in automatico, non modificarlo)
