@@ -8,8 +8,8 @@ window.GAMES_AUTO = {
       "loader": "Iris",
       "icona": "https://cdn.modrinth.com/data/Ohjuf7He/ff6b0a472af150bf3b8f7db9ff6464d4d7ac30b6_96.webp",
       "modrinth": "https://modrinth.com/shader/aetherfall-unbound",
-      "curseforge": "https://www.curseforge.com/minecraft/shaders/aetherfall-unbound",
-      "data": "2026-11-18"
+      "data": "2026-11-18T12:19:52.067944Z",
+      "curseforge": "https://www.curseforge.com/minecraft/shaders/aetherfall-unbound"
     },
     {
       "nome": "AetherFall: Horror Experience",
@@ -18,8 +18,8 @@ window.GAMES_AUTO = {
       "loader": "Iris, OptiFine",
       "icona": "https://cdn.modrinth.com/data/IRyEg0Sb/7be5d1d9b36d95b2357cbf3e22eba8f71fb04da3_96.webp",
       "modrinth": "https://modrinth.com/shader/aetherfall-horror-experience",
-      "curseforge": "https://www.curseforge.com/minecraft/shaders/aetherfall-horror-experience",
-      "data": "2026-12-08"
+      "data": "2026-11-18T10:16:05.008688Z",
+      "curseforge": "https://www.curseforge.com/minecraft/shaders/aetherfall-horror-experience"
     },
     {
       "nome": "AetherFall: Classic",
@@ -28,8 +28,8 @@ window.GAMES_AUTO = {
       "loader": "Iris",
       "icona": "https://cdn.modrinth.com/data/g6FMljBY/6b24ea86b5d77b5ffa5e703f5864b71f27797c62_96.webp",
       "modrinth": "https://modrinth.com/shader/aetherfall-classic",
-      "curseforge": "https://www.curseforge.com/minecraft/shaders/aetherfall-classic",
-      "data": "2026-11-22"
+      "data": "2026-11-10T20:19:45.569722Z",
+      "curseforge": "https://www.curseforge.com/minecraft/shaders/aetherfall-classic"
     },
     {
       "nome": "Smart AMD OpenGL Fix",
@@ -59,10 +59,11 @@ window.GAMES_AUTO = {
       "nome": "Better Allay",
       "tipo": "resource pack",
       "descrizione": "A Resuorce pack that makes the allay more cute",
+      "loader": "",
       "icona": "https://cdn.modrinth.com/data/F1Bhpfxn/b5aba78d822010a562fa3b8e161d9550d7bee9fd_96.webp",
       "modrinth": "https://modrinth.com/resourcepack/betterallay",
-      "curseforge": "https://www.curseforge.com/minecraft/texture-packs/better-allay",
-      "data": "2026-11-13"
+      "data": "2026-11-18T10:27:07.971048Z",
+      "curseforge": "https://www.curseforge.com/minecraft/texture-packs/better-allay"
     }
   ]
 };
