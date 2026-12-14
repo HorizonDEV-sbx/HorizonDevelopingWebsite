@@ -82,7 +82,7 @@
 
   var contenitore = document.getElementById("elenco-progetti");
 
-  (window.PROGETTI || []).forEach(function (p) {
+  (contenitore ? window.PROGETTI || [] : []).forEach(function (p) {
     var sez = el("article", "progetto tema-" + (p.tema === "chiaro" ? "chiaro" : "scuro"));
     sez.id = p.id;
     sez.setAttribute("aria-labelledby", p.id + "-titolo");
@@ -134,7 +134,8 @@
     contenitore.appendChild(sez);
   });
 
-  document.getElementById("anno").textContent = new Date().getFullYear();
+  var anno = document.getElementById("anno");
+  if (anno) anno.textContent = new Date().getFullYear();
 
   /* Menu su mobile */
   var toggle = document.querySelector(".nav-toggle");

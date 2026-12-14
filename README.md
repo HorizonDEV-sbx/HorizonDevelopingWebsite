@@ -18,13 +18,23 @@ Questo repository contiene il sito vetrina, pubblicato con GitHub Pages:
 | Horizon Workspace | Disponibile | [Horizon-Workspace](https://github.com/HorizonDEV-sbx/Horizon-Workspace) |
 | Open Street GP | Disponibile | [open-street-gp](https://github.com/HorizonDEV-sbx/open-street-gp) |
 
+## Horizon For The Games
+
+La pagina [`games.html`](games.html) presenta gli shader e le mod per Minecraft pubblicati su
+CurseForge e Modrinth, con il supporto via email. L'elenco è in [`js/games.js`](js/games.js):
+copia un blocco `{ ... }` e cambia nome, tipo, descrizione e link. Finché l'elenco è vuoto la pagina
+mostra solo la parte di supporto.
+
 ## Struttura
 
 ```
-index.html          pagina unica: apertura, progetti, chi siamo, servizi, contatti, footer
+index.html          homepage: apertura, progetti, For The Games, chi siamo, servizi, contatti
+games.html          pagina Horizon For The Games: shader, mod e supporto via email
 css/style.css       stile
 js/projects.js      elenco dei progetti (l'unico file da toccare per i progetti)
+js/games.js         elenco di shader e mod e indirizzo del supporto
 js/main.js          crea le sezioni dei progetti, menu mobile, animazioni
+js/games-page.js    crea le card di shader e mod e l'email di supporto precompilata
 assets/img/         logo, favicon, immagine per la condivisione e screenshot
 ```
 
@@ -46,8 +56,8 @@ I commenti in cima al file descrivono tutti i campi.
 
 ## Email di contatto
 
-L'indirizzo è in `index.html`, nella sezione `id="contatti"` (pulsante **Scrivici** e riga sotto).
-Per cambiarlo cerca `mailto:` e sostituisci l'indirizzo in tutti i punti in cui compare.
+L'indirizzo è in `index.html` e `games.html` (cerca `mailto:`) e in `js/games.js` (`GAMES_EMAIL`).
+Per cambiarlo sostituiscilo in tutti questi punti.
 
 ## Provare il sito in locale
 

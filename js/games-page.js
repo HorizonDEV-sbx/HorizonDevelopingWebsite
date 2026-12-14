@@ -1,0 +1,82 @@
+(function () {
+  "use strict";
+
+  var email = window.GAMES_EMAIL;
+  var elenco = window.GAMES || [];
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    return e;
+  }
+
+  /* Link mailto con oggetto e testo già compilati */
+  function mailSupporto(nome) {
+    var oggetto = "Supporto Horizon For The Games" + (nome ? " – " + nome : "");
+    var corpo = [
+      "Ciao,",
+      "",
+      "Shader o mod: " + (nome || ""),
+      "Versione di Minecraft: ",
+      "Loader e versione (Iris, OptiFine, Fabric, NeoForge…): ",
+      "Scheda video e sistema operativo: ",
+      "Altre mod installate: ",
+      "",
+      "Cosa succede:",
+      "",
+      "Cosa ti aspettavi:",
+      "",
+      "(Se puoi, allega uno screenshot e il file latest.log o il crash report.)"
+    ].join("\n");
+    return "mailto:" + email + "?subject=" + encodeURIComponent(oggetto) + "&body=" + encodeURIComponent(corpo);
+  }
+
+  document.querySelectorAll("[data-mail-supporto]").forEach(function (a) {
+    a.href = mailSupporto("");
+  });
+  document.querySelectorAll("[data-mail-indirizzo]").forEach(function (a) {
+    a.href = "mailto:" + email;
+    a.textContent = email;
+  });
+
+  var griglia = document.getElementById("elenco-games");
+  if (!griglia) return;
+  if (!elenco.length) {
+    /* Elenco vuoto: nasconde la sezione e il pulsante che porta lì */
+    var sezione = document.getElementById("shader-e-mod");
+    if (sezione) sezione.hidden = true;
+    document.querySelectorAll('a[href="#shader-e-mod"]').forEach(function (a) { a.hidden = true; });
+    return;
+  }
+  griglia.hidden = false;
+
+  elenco.forEach(function (g) {
+    var card = el("li", "card-game reveal");
+    card.appendChild(el("p", "card-game-tipo", g.tipo || ""));
+    card.appendChild(el("h3", null, g.nome));
+    if (g.descrizione) card.appendChild(el("p", "card-game-desc", g.descrizione));
+
+    var meta = [];
+    if (g.versioni) meta.push("Minecraft " + g.versioni);
+    if (g.loader) meta.push(g.loader);
+    if (meta.length) card.appendChild(el("p", "card-game-meta", meta.join(" · ")));
+
+    var azioni = el("div", "card-game-azioni");
+    [["Modrinth", g.modrinth], ["CurseForge", g.curseforge]].forEach(function (l) {
+      if (!l[1]) return;
+      var a = el("a", "link-freccia", l[0]);
+      a.href = l[1];
+      a.rel = "noopener";
+      a.setAttribute("aria-label", g.nome + " su " + l[0]);
+      azioni.appendChild(a);
+    });
+    var s = el("a", "link-freccia", "Chiedi supporto");
+    s.href = mailSupporto(g.nome);
+    s.setAttribute("aria-label", "Chiedi supporto per " + g.nome + " via email");
+    azioni.appendChild(s);
+    card.appendChild(azioni);
+
+    griglia.appendChild(card);
+  });
+})();
