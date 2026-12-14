@@ -351,8 +351,10 @@ h1, h2, h3 { text-wrap: balance; }
   background: var(--bianco); border-radius: 24px; padding: 32px 30px 28px;
   display: flex; flex-direction: column; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
 }
+.card-game-testa { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.card-game-icona { width: 56px; height: 56px; border-radius: 14px; object-fit: cover; background: var(--chiaro); }
 .card-game-tipo {
-  align-self: flex-start; margin: 0 0 16px; padding: 4px 12px; border-radius: 980px;
+  align-self: flex-start; margin: 0; padding: 4px 12px; border-radius: 980px;
   font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
   color: #9a3c00; background: #fff1e0;
 }
@@ -375,3 +377,4 @@ h1, h2, h3 { text-wrap: balance; }
   .games-hero { margin: 8px 8px 0; padding: 80px 18px 90px; border-radius: 20px; }
   .supporto-info { padding: 24px 20px 18px; }
 }
+.intestazione-link a { color: var(--arancio); }

@@ -17,7 +17,7 @@
     var corpo = [
       "Ciao,",
       "",
-      "Shader o mod: " + (nome || ""),
+      "Progetto: " + (nome || ""),
       "Versione di Minecraft: ",
       "Loader e versione (Iris, OptiFine, Fabric, NeoForge…): ",
       "Scheda video e sistema operativo: ",
@@ -53,7 +53,19 @@
 
   elenco.forEach(function (g) {
     var card = el("li", "card-game reveal");
-    card.appendChild(el("p", "card-game-tipo", g.tipo || ""));
+    var testa = el("div", "card-game-testa");
+    if (g.icona) {
+      var ic = el("img", "card-game-icona");
+      ic.src = g.icona;
+      ic.alt = "";
+      ic.width = 56;
+      ic.height = 56;
+      ic.loading = "lazy";
+      ic.addEventListener("error", function () { ic.remove(); });
+      testa.appendChild(ic);
+    }
+    testa.appendChild(el("p", "card-game-tipo", g.tipo || ""));
+    card.appendChild(testa);
     card.appendChild(el("h3", null, g.nome));
     if (g.descrizione) card.appendChild(el("p", "card-game-desc", g.descrizione));
 
