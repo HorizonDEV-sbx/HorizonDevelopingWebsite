@@ -2,7 +2,24 @@
   "use strict";
 
   var email = window.GAMES_EMAIL;
-  var elenco = window.GAMES || [];
+
+  /* Unisce l'elenco automatico (games-dati.js) con i testi in italiano (games.js) */
+  function chiave(nome) { return String(nome || "").toLowerCase().replace(/[^a-z0-9]/g, ""); }
+  var manuali = {};
+  (window.GAMES || []).forEach(function (g) { manuali[chiave(g.nome)] = g; });
+  var auto = (window.GAMES_AUTO && window.GAMES_AUTO.progetti) || [];
+  var elenco = auto.map(function (a) {
+    var m = manuali[chiave(a.nome)];
+    var unito = {};
+    Object.keys(a).forEach(function (k) { unito[k] = a[k]; });
+    if (m) {
+      Object.keys(m).forEach(function (k) { if (m[k]) unito[k] = m[k]; });
+      delete manuali[chiave(a.nome)];
+    }
+    return unito;
+  });
+  /* Progetti aggiunti solo a mano */
+  (window.GAMES || []).forEach(function (g) { if (manuali[chiave(g.nome)]) elenco.push(g); });
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);

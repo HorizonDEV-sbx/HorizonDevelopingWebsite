@@ -1,0 +1,47 @@
+name: Aggiorna shader e mod
+
+# Ogni giorno legge i progetti di HorizonDev su Modrinth e CurseForge
+# e aggiorna js/games-dati.js. Si può avviare anche a mano da Actions → Run workflow.
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: aggiorna-games
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Leggi Modrinth e CurseForge
+        env:
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+        run: python3 scripts/aggiorna_games.py
+
+      - name: Salva e pubblica se ci sono novità
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- js/games-dati.js; then
+            echo "Nessuna novità."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add js/games-dati.js
+          git commit -m "Aggiorna shader e mod da Modrinth e CurseForge"
+          git push
+          # I commit fatti con il token di Actions non avviano da soli GitHub Pages: lo chiediamo esplicitamente
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pubblicazione Pages non avviata"

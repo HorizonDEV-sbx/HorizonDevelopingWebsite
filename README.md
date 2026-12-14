@@ -20,10 +20,22 @@ Questo repository contiene il sito vetrina, pubblicato con GitHub Pages:
 
 ## Horizon For The Games
 
-La pagina [`games.html`](games.html) presenta gli shader e le mod per Minecraft pubblicati su
-CurseForge e Modrinth, con il supporto via email. L'elenco è in [`js/games.js`](js/games.js):
-copia un blocco `{ ... }` e cambia nome, tipo, descrizione e link. Finché l'elenco è vuoto la pagina
-mostra solo la parte di supporto.
+La pagina [`games.html`](games.html) presenta shader, mod, modpack e resource pack per Minecraft
+pubblicati da HorizonDev su [Modrinth](https://modrinth.com/user/HorizonDev) e
+[CurseForge](https://www.curseforge.com/members/horizondev/projects), con il supporto via email.
+
+**L'elenco si aggiorna da solo.** Ogni giorno il workflow
+[`aggiorna-games.yml`](.github/workflows/aggiorna-games.yml) esegue
+[`scripts/aggiorna_games.py`](scripts/aggiorna_games.py), che legge i due profili e riscrive
+`js/games-dati.js`. Si può avviare anche a mano da **Actions → Aggiorna shader e mod → Run workflow**.
+
+- Modrinth funziona senza configurazione.
+- CurseForge richiede una chiave API gratuita: creala su <https://console.curseforge.com/> e salvala in
+  **Settings → Secrets and variables → Actions** come secret `CF_API_KEY`. Senza chiave, i progetti
+  CurseForge già presenti restano, ma quelli nuovi pubblicati solo su CurseForge non compaiono.
+
+I progetti nuovi appaiono con la descrizione originale della piattaforma. Per tradurla in italiano
+aggiungi il progetto in [`js/games.js`](js/games.js) con lo stesso nome.
 
 ## Struttura
 
@@ -32,7 +44,10 @@ index.html          homepage: apertura, progetti, For The Games, chi siamo, serv
 games.html          pagina Horizon For The Games: shader, mod e supporto via email
 css/style.css       stile
 js/projects.js      elenco dei progetti (l'unico file da toccare per i progetti)
-js/games.js         elenco di shader e mod e indirizzo del supporto
+js/games-dati.js    elenco di shader e mod (generato in automatico, non modificarlo)
+js/games.js         descrizioni in italiano e indirizzo del supporto
+scripts/            script che aggiorna js/games-dati.js
+.github/workflows/  aggiornamento giornaliero
 js/main.js          crea le sezioni dei progetti, menu mobile, animazioni
 js/games-page.js    crea le card di shader e mod e l'email di supporto precompilata
 assets/img/         logo, favicon, immagine per la condivisione e screenshot
