@@ -2,6 +2,14 @@
 window.GAMES_AUTO = {
   "progetti": [
     {
+      "nome": "Nebula: Unbound",
+      "tipo": "shader",
+      "descrizione": "An Ultra Cinematic ShaderPack made for High-End and Mid-Range PCs",
+      "icona": "https://media.forgecdn.net/avatars/thumbnails/2301/274/256/256/639328536931770304.png",
+      "curseforge": "https://www.curseforge.com/minecraft/shaders/nebula-unbound",
+      "data": "2026-12-14T14:16:41.89Z"
+    },
+    {
       "nome": "AetherFall: Unbound",
       "tipo": "shader",
       "descrizione": "A Shaderpack that features Ray Tracing, Path Tracing and much more",
