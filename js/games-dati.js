@@ -37,7 +37,7 @@ window.GAMES_AUTO = {
       "descrizione": "This Mod fixes OpenGL Rendering and adds FSR 1 on Radeon GPUs",
       "icona": "https://media.forgecdn.net/avatars/thumbnails/2248/92/256/256/639314146018132830.png",
       "curseforge": "https://www.curseforge.com/minecraft/mc-mods/smart-amd-opengl-fix",
-      "data": "2026-12-01"
+      "data": "2026-12-01T15:10:04.497Z"
     },
     {
       "nome": "Super Enchanted MC Experience",
@@ -45,7 +45,7 @@ window.GAMES_AUTO = {
       "descrizione": "A Modpack full of vanilla content that will blow your mind",
       "icona": "https://media.forgecdn.net/avatars/thumbnails/2259/926/256/256/639317322861744292.png",
       "curseforge": "https://www.curseforge.com/minecraft/modpacks/supe-enchanted-mc-ex",
-      "data": "2026-12-01"
+      "data": "2026-12-01T14:32:13.137Z"
     },
     {
       "nome": "Ultimate Horror Experience (Knocker)",
@@ -53,7 +53,7 @@ window.GAMES_AUTO = {
       "descrizione": "This modpack adds to Minecraft the scariest entities on the modding community",
       "icona": "https://media.forgecdn.net/avatars/thumbnails/2205/176/256/256/639302567785266897.jpeg",
       "curseforge": "https://www.curseforge.com/minecraft/modpacks/ultimate-knocker-experience",
-      "data": "2026-11-18"
+      "data": "2026-11-18T19:39:20.227Z"
     },
     {
       "nome": "Better Allay",
