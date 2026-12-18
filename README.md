@@ -48,6 +48,7 @@ aggiungi il progetto in [`js/games.js`](js/games.js) con lo stesso nome.
 index.html          homepage: apertura, progetti, For The Games, chi siamo, servizi, contatti
 games.html          pagina Horizon For The Games: shader, mod e supporto via email
 games-non-supportati.html  progetti non certificati Made by Horizon, senza supporto
+stranslator.html    pagina dedicata a STranslator
 css/style.css       stile
 js/projects.js      elenco dei progetti (l'unico file da toccare per i progetti)
 js/games-dati.js    elenco di shader e mod (generato in automatico, non modificarlo)

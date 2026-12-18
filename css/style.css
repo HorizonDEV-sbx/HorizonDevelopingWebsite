@@ -423,3 +423,70 @@ h1, h2, h3 { text-wrap: balance; }
 .fin-os-mac { color: var(--testo); }
 .fin-freccia { color: var(--accento); }
 @media (max-width: 600px) { .grafica-finestra { aspect-ratio: auto; padding: 28px 14px; } }
+
+/* Pagina di un progetto (STranslator) */
+.pagina-progetto .occhiello { color: var(--accento); }
+.st-hero {
+  text-align: center; padding: 90px 22px 40px; margin: 12px 12px 0; border-radius: 28px; background: var(--bianco);
+}
+.st-hero h1 { font-size: clamp(46px, 8vw, 96px); line-height: 1.02; letter-spacing: -0.02em; font-weight: 700; margin: 0; }
+.st-hero .hero-testo { max-width: 700px; }
+.st-media { margin-top: 56px; }
+.btn-accento { background: var(--accento); color: #fff; }
+.btn-accento:hover { filter: brightness(1.1); }
+.btn-secondario-accento { color: var(--accento); border: 1.5px solid var(--accento); padding: 11.5px 24.5px; }
+.btn-secondario-accento:hover { background: var(--accento); color: #fff; }
+.pagina-progetto .card-servizio h3 { margin-bottom: 0; }
+.pagina-progetto .card-servizio p { margin-bottom: 0; }
+.pagina-progetto code { font-size: .92em; }
+
+.tabella-wrap { margin-top: 40px; overflow-x: auto; border-radius: 18px; border: 1px solid rgba(0,0,0,.08); }
+.tabella { width: 100%; border-collapse: collapse; font-size: 17px; text-align: left; }
+.tabella th, .tabella td { padding: 16px 20px; border-bottom: 1px solid rgba(0,0,0,.08); vertical-align: top; }
+.tabella thead th { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--testo-2); background: var(--chiaro); }
+.tabella tbody tr:last-child th, .tabella tbody tr:last-child td { border-bottom: 0; }
+.tabella tbody th { white-space: nowrap; font-weight: 600; }
+.tabella td { color: var(--testo-2); }
+
+.requisiti { margin: 40px 0 0; padding: 24px 28px; border-radius: 18px; background: var(--bianco); }
+.requisiti h3 { margin: 0 0 6px; font-size: 19px; }
+.requisiti p { margin: 0; color: var(--testo-2); font-size: 17px; }
+.passi { list-style: none; counter-reset: passo; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.passi li {
+  counter-increment: passo; position: relative; background: var(--bianco); border-radius: 18px;
+  padding: 24px 28px 24px 78px;
+}
+.passi li::before {
+  content: counter(passo); position: absolute; left: 24px; top: 22px; width: 36px; height: 36px; border-radius: 50%;
+  background: var(--accento); color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center;
+}
+.passi h3 { margin: 4px 0 6px; font-size: 19px; }
+.passi p { margin: 0; color: var(--testo-2); font-size: 17px; }
+.passi pre {
+  margin: 14px 0 0; padding: 16px 18px; border-radius: 12px; background: #1d1d1f; color: #f5f5f7;
+  font-size: 14px; line-height: 1.6; overflow-x: auto;
+}
+
+.stato-lista { list-style: none; padding: 0; margin: 36px 0 0; display: grid; gap: 10px; }
+.stato-lista li {
+  display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-radius: 14px; background: var(--chiaro); font-size: 17px;
+}
+.stato-ok, .stato-prova {
+  flex: none; font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+  padding: 4px 10px; border-radius: 980px; min-width: 104px; text-align: center;
+}
+.stato-ok { color: #0b6b2e; background: #e3f6ea; }
+.stato-prova { color: #9a3c00; background: #fff1e0; }
+
+.limiti { text-align: left; max-width: 680px; margin: 28px auto 36px; padding-left: 22px; color: var(--testo-scuro-2); font-size: 17px; line-height: 1.55; }
+.limiti li { margin-bottom: 10px; }
+
+@media (max-width: 600px) {
+  .st-hero { margin: 8px 8px 0; padding: 70px 16px 30px; border-radius: 20px; }
+  .passi li { padding: 20px 18px 20px 64px; }
+  .passi li::before { left: 16px; top: 18px; }
+  .stato-lista li { flex-direction: column; align-items: flex-start; gap: 6px; }
+}
+.pagina-progetto .contatti .occhiello { color: #a5a4ff; }
+.pagina-progetto .contatti .btn-primario { background: #a5a4ff; color: #000; }
+.pagina-progetto .contatti .btn-primario:hover { background: #bdbcff; }

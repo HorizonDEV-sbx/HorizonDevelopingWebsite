@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>STranslator · Giochi Steam per Windows su Mac · Horizon Developing</title>
+  <meta name="description" content="STranslator è un'app nativa per Mac Apple Silicon che prepara un ambiente Windows separato, installa Steam per Windows e avvia i giochi che possiedi.">
+  <link rel="canonical" href="https://horizondev-sbx.github.io/HorizonDevelopingWebsite/stranslator.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Horizon Developing">
+  <meta property="og:title" content="STranslator · Giochi Steam per Windows su Mac">
+  <meta property="og:description" content="App nativa per Mac Apple Silicon che installa Steam per Windows e avvia i giochi che possiedi.">
+  <meta property="og:url" content="https://horizondev-sbx.github.io/HorizonDevelopingWebsite/stranslator.html">
+  <meta property="og:image" content="https://horizondev-sbx.github.io/HorizonDevelopingWebsite/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Il logo di Horizon Developing">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="STranslator · Giochi Steam per Windows su Mac">
+  <meta name="twitter:description" content="App nativa per Mac Apple Silicon che installa Steam per Windows e avvia i giochi che possiedi.">
+  <meta name="twitter:image" content="https://horizondev-sbx.github.io/HorizonDevelopingWebsite/assets/img/og-image.png">
+
+  <meta name="theme-color" content="#f5f5f7">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="index.html">
+        <img src="assets/img/favicon.png" alt="" width="22" height="22">
+        <span>Horizon Developing</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav-toggle-barre" aria-hidden="true"></span>
+        <span class="sr-only">Apri il menu</span>
+      </button>
+      <nav id="nav-menu" class="nav-menu" aria-label="Principale">
+        <ul>
+          <li><a href="index.html#progetti" aria-current="true">Progetti</a></li>
+          <li><a href="games.html">For The Games</a></li>
+          <li><a href="index.html#chi-siamo">Chi siamo</a></li>
+          <li><a href="index.html#servizi">Servizi</a></li>
+          <li><a href="index.html#contatti">Contatti</a></li>
+          <li><a class="nav-esterno" href="https://github.com/HorizonDEV-sbx" rel="noopener">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenuto" class="pagina-progetto" style="--accento:#5e5ce6">
+    <section class="st-hero" aria-labelledby="st-titolo">
+      <p class="etichetta reveal">In sviluppo</p>
+      <h1 id="st-titolo" class="reveal">STranslator</h1>
+      <p class="hero-sub reveal">I tuoi giochi Steam per Windows, sul Mac.</p>
+      <p class="hero-testo reveal">App nativa per Mac Apple Silicon che prepara un ambiente Windows separato, ci installa Steam per Windows e avvia i giochi che possiedi. Steam e i giochi restano programmi Windows: vengono tradotti da Wine, Rosetta 2 e D3DMetal, non diventano nativi.</p>
+      <div class="hero-azioni reveal">
+        <a class="btn btn-accento" href="https://github.com/HorizonDEV-sbx/STranslator" rel="noopener">Segui lo sviluppo su GitHub</a>
+        <a class="btn btn-secondario-accento" href="#installare">Come installarlo</a>
+      </div>
+      <div class="progetto-media reveal st-media">
+        <div class="grafica grafica-finestra" role="img" aria-label="Illustrazione: una finestra del Mac con il passaggio da Windows a macOS">
+          <div class="fin" aria-hidden="true">
+            <div class="fin-barra"><span class="fin-pallino fin-r"></span><span class="fin-pallino fin-g"></span><span class="fin-pallino fin-v"></span></div>
+            <div class="fin-corpo">
+              <div class="fin-flusso"><span class="fin-os">Windows</span><span class="fin-freccia">&rarr;</span><span class="fin-os fin-os-mac">macOS</span></div>
+              <ul class="ws-chips"><li>D3DMetal</li><li>DXMT</li><li>DXVK</li><li>Wine</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sezione" aria-labelledby="st-funzioni">
+      <div class="sezione-inner">
+        <div class="intestazione">
+          <p class="occhiello reveal">Cosa fa</p>
+          <h2 id="st-funzioni" class="reveal">Tutto pronto in un clic.</h2>
+        </div>
+        <ul class="servizi">
+          <li class="card-servizio reveal"><h3>Steam senza clic</h3><p>Scarica il motore Sikarugir, ne controlla i checksum SHA-256 e installa Steam per Windows in modalità silenziosa.</p></li>
+          <li class="card-servizio reveal"><h3>Grafica per ogni gioco</h3><p>Scegli la traduzione DirectX (D3DMetal, DXMT o DXVK), attiva il Metal HUD o MetalFX gioco per gioco.</p></li>
+          <li class="card-servizio reveal"><h3>Il tuo Mac resta separato</h3><p>Le cartelle personali del Mac restano fuori dall'ambiente Windows. Niente <code>sudo</code> e nessuna modifica alle impostazioni di sistema.</p></li>
+          <li class="card-servizio reveal"><h3>Correzioni reversibili</h3><p>Correzioni pronte per i video dei giochi Unreal Engine e per DLSS → MetalFX, che si annullano con un interruttore.</p></li>
+          <li class="card-servizio reveal"><h3>Rimozione completa</h3><p>"Disinstalla tutto" sposta l'ambiente nel Cestino: lo recuperi finché non lo svuoti.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="grafica" class="sezione sezione-chiaro" aria-labelledby="st-grafica">
+      <div class="sezione-inner stretto-elenco">
+        <div class="intestazione">
+          <p class="occhiello reveal">Impostazioni grafiche</p>
+          <h2 id="st-grafica" class="reveal">Quale traduzione scegliere.</h2>
+        </div>
+        <div class="tabella-wrap reveal">
+          <table class="tabella">
+            <thead><tr><th scope="col">Opzione</th><th scope="col">Quando usarla</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">D3DMetal</th><td>Predefinita, e l'unica per DirectX 12.</td></tr>
+              <tr><th scope="row">DXMT</th><td>Alternativa per DirectX 10 e 11.</td></tr>
+              <tr><th scope="row">DXVK</th><td>Ultimo tentativo per DirectX 10 e 11.</td></tr>
+              <tr><th scope="row">MetalFX</th><td>Sperimentale: alcuni giochi non mostrano comunque DLSS.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="nota-pagina reveal">Su un Mac M4 senza ventola conviene partire da 1280×832 o 1440×900, dettagli medi e limite a 60 FPS, poi aumentare.</p>
+      </div>
+    </section>
+
+    <section id="installare" class="sezione" aria-labelledby="st-installare">
+      <div class="sezione-inner stretto-elenco">
+        <div class="intestazione">
+          <p class="occhiello reveal">Installare</p>
+          <h2 id="st-installare" class="reveal">Come iniziare.</h2>
+        </div>
+        <div class="requisiti reveal">
+          <h3>Requisiti</h3>
+          <p>Mac con Apple Silicon, macOS 14.6 o successivo, Rosetta 2, Xcode o Command Line Tools per compilare. Circa 3,6 GB su disco, giochi esclusi.</p>
+        </div>
+        <ol class="passi">
+          <li class="reveal"><h3>Compila e installa l'app</h3><p>Scarica il repository e lancia lo script: l'app finisce nella cartella Applicazioni.</p><pre><code>git clone https://github.com/HorizonDEV-sbx/STranslator
+cd STranslator
+scripts/build.sh --install</code></pre></li>
+          <li class="reveal"><h3>Installa Steam per Windows</h3><p>Apri STranslator e premi <strong>Installa Steam per Windows</strong>. Non serve fare altro: Steam si installa senza clic.</p></li>
+          <li class="reveal"><h3>Accedi a Steam</h3><p>Chiudi Steam per Mac, premi <strong>Apri Steam</strong> ed esegui l'accesso. Al primo avvio Steam si aggiorna e può sembrare fermo per diversi minuti.</p></li>
+          <li class="reveal"><h3>Gioca</h3><p>I giochi installati compaiono nell'app, ognuno con le sue impostazioni grafiche. Avviali da STranslator a Steam chiuso, oppure dalla libreria di Steam.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="stato" class="sezione sezione-chiaro" aria-labelledby="st-stato">
+      <div class="sezione-inner stretto-elenco">
+        <div class="intestazione">
+          <p class="occhiello reveal">Stato</p>
+          <h2 id="st-stato" class="reveal">Cosa è già stato verificato.</h2>
+          <p class="intestazione-testo reveal">Prove del 17 dicembre 2026 su MacBook Air M4.</p>
+        </div>
+        <ul class="stato-lista">
+          <li class="reveal"><span class="stato-ok">Verificato</span>Compilazione e apertura dell'app</li>
+          <li class="reveal"><span class="stato-ok">Verificato</span>Download, controllo dei checksum e creazione dell'ambiente Windows</li>
+          <li class="reveal"><span class="stato-ok">Verificato</span>Installazione, avvio e aggiornamento di Steam</li>
+          <li class="reveal"><span class="stato-ok">Verificato</span>Accesso a Steam e download dei giochi</li>
+          <li class="reveal"><span class="stato-ok">Verificato</span>Annullamento dell'installazione senza processi rimasti</li>
+          <li class="reveal"><span class="stato-prova">Da provare</span>Avvio dei giochi</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="limiti" class="sezione" aria-labelledby="st-limiti">
+      <div class="contatti reveal">
+        <p class="occhiello">Prima di usarlo</p>
+        <h2 id="st-limiti">Cosa sapere.</h2>
+        <ul class="limiti">
+          <li>Funziona solo con i giochi che possiedi su Steam. Non tocca DRM né anti-cheat.</li>
+          <li>I giochi con anti-cheat a livello kernel (Easy Anti-Cheat, BattlEye e simili) non funzionano. Evita anche i giochi competitivi con VAC, come Counter-Strike 2.</li>
+          <li>Non è supportato da Valve, dal progetto Wine né da Sikarugir: aggiornamenti di Steam, dei giochi o di macOS possono romperlo.</li>
+          <li>Il motore Sikarugir non è autenticato da Apple: usarlo significa fidarsi di quel progetto. STranslator lo scarica solo dalle release ufficiali.</li>
+          <li>macOS 28 ridurrà Rosetta 2, e il motore potrebbe smettere di funzionare. La compatibilità va verificata gioco per gioco.</li>
+        </ul>
+        <div class="hero-azioni">
+          <a class="btn btn-primario" href="https://github.com/HorizonDEV-sbx/STranslator" rel="noopener">Documentazione completa su GitHub</a>
+        </div>
+        <p class="contatti-email">Codice sotto licenza MIT. La licenza non copre Sikarugir, Wine, Steam né i giochi.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-marchio">
+        <img src="assets/img/logo-dark.png" alt="" width="120" height="81">
+        <p class="footer-nome">Horizon Developing</p>
+        <p>Applicazioni e strumenti digitali per clienti e progetti open source.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Piè di pagina">
+        <ul>
+          <li><a href="index.html#progetti">Progetti</a></li>
+          <li><a href="games.html">For The Games</a></li>
+          <li><a href="index.html#chi-siamo">Chi siamo</a></li>
+          <li><a href="index.html#servizi">Servizi</a></li>
+          <li><a href="index.html#contatti">Contatti</a></li>
+          <li><a href="https://github.com/HorizonDEV-sbx" rel="noopener">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-note">
+      <p>Steam è un marchio di Valve Corporation. STranslator non è affiliato né supportato da Valve, dal progetto Wine o da Sikarugir.</p>
+      <p>© <span id="anno">2026</span> Horizon Developing</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -138,11 +138,14 @@ window.PROGETTI = [
       "Le cartelle del Mac restano fuori dall'ambiente Windows.",
     ],
     stato: "in-sviluppo",
-    url: "https://github.com/HorizonDEV-sbx/STranslator",
+    url: "stranslator.html",
     tema: "chiaro",
     accento: "#5e5ce6",
     grafica: "finestra",
     tecnologie: ["D3DMetal", "DXMT", "DXVK", "Wine"],
+    link: [
+      { testo: "GitHub", url: "https://github.com/HorizonDEV-sbx/STranslator" },
+    ],
     nota: "Funziona con i giochi che possiedi su Steam. Non è supportato da Valve; i giochi con anti-cheat a livello kernel non funzionano.",
   },
 ];
