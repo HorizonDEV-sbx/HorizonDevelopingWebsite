@@ -17,6 +17,7 @@ Questo repository contiene il sito vetrina, pubblicato con GitHub Pages:
 | Horizon Kinect | Disponibile | [Horizon-Kinect](https://github.com/HorizonDEV-sbx/Horizon-Kinect) |
 | Horizon Workspace | Disponibile | [Horizon-Workspace](https://github.com/HorizonDEV-sbx/Horizon-Workspace) |
 | Open Street GP | Disponibile | [open-street-gp](https://github.com/HorizonDEV-sbx/open-street-gp) |
+| STranslator | In sviluppo | [STranslator](https://github.com/HorizonDEV-sbx/STranslator) |
 
 ## Horizon For The Games
 
@@ -70,7 +71,7 @@ Copia un blocco `{ ... }` e cambia i testi. I campi principali:
 - `url`: la pagina a cui porta il pulsante principale;
 - `link`: link secondari (download, wiki, GitHub);
 - `immagine` e `alt`: uno screenshot reale in `assets/img/` e la sua descrizione;
-- `grafica`: composizione grafica usata quando manca uno screenshot.
+- `grafica`: composizione grafica usata quando manca uno screenshot (`workspace`, `strada` o `finestra`).
 
 I commenti in cima al file descrivono tutti i campi.
 

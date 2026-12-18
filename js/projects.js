@@ -11,7 +11,7 @@
  * accento:   colore dei link della sezione
  * immagine:  screenshot reale in assets/img/ (facoltativo) con il suo testo "alt"
  * grafica:   composizione grafica da usare quando manca uno screenshot
- *            ("workspace" o "strada"); non rappresenta l'interfaccia del prodotto
+ *            ("workspace", "strada" o "finestra"); non rappresenta l'interfaccia del prodotto
  * etichetta: parola facoltativa mostrata sopra il nome (es. "Sperimentale")
  * nota:      testo piccolo facoltativo sotto i link
  */
@@ -125,5 +125,24 @@ window.PROGETTI = [
     link: [
       { testo: "Scarica l'ultima versione", url: "https://github.com/HorizonDEV-sbx/open-street-gp/releases/latest" },
     ],
+  },
+  {
+    id: "stranslator",
+    nome: "STranslator",
+    frase: "I tuoi giochi Steam per Windows, sul Mac.",
+    descrizione:
+      "App nativa per Mac Apple Silicon che prepara un ambiente Windows separato, ci installa Steam e avvia i giochi che possiedi.",
+    punti: [
+      "Installazione di Steam automatica, senza clic.",
+      "D3DMetal, DXMT o DXVK, con impostazioni per ogni gioco.",
+      "Le cartelle del Mac restano fuori dall'ambiente Windows.",
+    ],
+    stato: "in-sviluppo",
+    url: "https://github.com/HorizonDEV-sbx/STranslator",
+    tema: "chiaro",
+    accento: "#5e5ce6",
+    grafica: "finestra",
+    tecnologie: ["D3DMetal", "DXMT", "DXVK", "Wine"],
+    nota: "Funziona con i giochi che possiedi su Steam. Non è supportato da Valve; i giochi con anti-cheat a livello kernel non funzionano.",
   },
 ];

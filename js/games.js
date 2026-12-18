@@ -21,6 +21,12 @@
  */
 window.GAMES = [
   {
+    nome: "Nebula: Unbound",
+    descrizione: "Shader pack cinematografico e fisicamente realistico, con path tracing, aurora boreale e uno spazio profondo nell'End.",
+    loader: "Iris, Oculus",
+    versioni: "1.20 – 26.4",
+  },
+  {
     nome: "AetherFall: Unbound",
     supportato: false,
     descrizione: "Shaderpack con ray tracing, path tracing e molto altro.",

@@ -80,6 +80,29 @@
     return box;
   }
 
+  function graficaFinestra(p) {
+    var box = el("div", "grafica grafica-finestra");
+    box.setAttribute("role", "img");
+    box.setAttribute("aria-label", "Illustrazione: una finestra del Mac con il passaggio da Windows a macOS (" + (p.tecnologie || []).join(", ") + ")");
+    var fin = el("div", "fin");
+    fin.setAttribute("aria-hidden", "true");
+    var barra = el("div", "fin-barra");
+    ["r", "g", "v"].forEach(function (c) { barra.appendChild(el("span", "fin-pallino fin-" + c)); });
+    fin.appendChild(barra);
+    var corpo = el("div", "fin-corpo");
+    var flusso = el("div", "fin-flusso");
+    flusso.appendChild(el("span", "fin-os", "Windows"));
+    flusso.appendChild(el("span", "fin-freccia", "\u2192"));
+    flusso.appendChild(el("span", "fin-os fin-os-mac", "macOS"));
+    corpo.appendChild(flusso);
+    var chips = el("ul", "ws-chips");
+    (p.tecnologie || []).forEach(function (n) { chips.appendChild(el("li", null, n)); });
+    corpo.appendChild(chips);
+    fin.appendChild(corpo);
+    box.appendChild(fin);
+    return box;
+  }
+
   var contenitore = document.getElementById("elenco-progetti");
 
   (contenitore ? window.PROGETTI || [] : []).forEach(function (p) {
@@ -120,6 +143,8 @@
       media.appendChild(img);
     } else if (p.grafica === "workspace") {
       media.appendChild(graficaWorkspace(p));
+    } else if (p.grafica === "finestra") {
+      media.appendChild(graficaFinestra(p));
     } else {
       media.appendChild(graficaStrada(p));
     }
