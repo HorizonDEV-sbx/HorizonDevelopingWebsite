@@ -23,7 +23,7 @@ window.GAMES_AUTO = {
       "nome": "AetherFall: Horror Experience",
       "tipo": "shader",
       "descrizione": "A shaderpack made for horror modpacks",
-      "loader": "Iris, OptiFine",
+      "loader": "Iris",
       "icona": "https://cdn.modrinth.com/data/IRyEg0Sb/7be5d1d9b36d95b2357cbf3e22eba8f71fb04da3_96.webp",
       "modrinth": "https://modrinth.com/shader/aetherfall-horror-experience",
       "data": "2026-11-18T10:16:05.008688Z",
