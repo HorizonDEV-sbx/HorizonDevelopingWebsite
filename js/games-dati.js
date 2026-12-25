@@ -59,9 +59,11 @@ window.GAMES_AUTO = {
       "nome": "Ultimate Horror Experience (Knocker)",
       "tipo": "modpack",
       "descrizione": "This modpack adds to Minecraft the scariest entities on the modding community",
-      "icona": "https://media.forgecdn.net/avatars/thumbnails/2205/176/256/256/639302567785266897.jpeg",
-      "curseforge": "https://www.curseforge.com/minecraft/modpacks/ultimate-knocker-experience",
-      "data": "2026-11-18T19:39:20.227Z"
+      "loader": "Forge",
+      "icona": "https://cdn.modrinth.com/data/R2mO7mPI/cdf248a6db8b800d7a9022065c77a06f4946dacd_96.webp",
+      "modrinth": "https://modrinth.com/modpack/ultimate-horror-experience-knocker",
+      "data": "2026-11-18T12:55:25.009012Z",
+      "curseforge": "https://www.curseforge.com/minecraft/modpacks/ultimate-knocker-experience"
     },
     {
       "nome": "Better Allay",
