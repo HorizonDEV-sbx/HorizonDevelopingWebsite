@@ -696,14 +696,13 @@ h1, h2, h3 { text-wrap: balance; }
 
 /* Horizon Arts */
 .arts {
-  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 48px; align-items: end;
-  padding: 64px 64px 0; border-radius: 28px; overflow: hidden; background: var(--bianco);
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 48px; align-items: center;
+  padding: 48px 64px; border-radius: 28px; overflow: hidden; background: #e6e6e6; /* stesso fondo del logo */
 }
-.arts-testo { padding-bottom: 64px; }
+.arts .occhiello { color: var(--testo); }
 .arts-testo .testo-grande { margin-top: 18px; }
-.arts-grafica { display: block; width: 100%; height: auto; }
+.arts-logo { display: block; width: 100%; height: auto; }
 .games-banner .testo-grande a { color: var(--arancio-chiaro); }
 @media (max-width: 760px) {
-  .arts { grid-template-columns: 1fr; gap: 36px; padding: 40px 24px 0; border-radius: 20px; text-align: center; }
-  .arts-testo { padding-bottom: 0; }
+  .arts { grid-template-columns: 1fr; gap: 28px; padding: 40px 24px 28px; border-radius: 20px; text-align: center; }
 }
