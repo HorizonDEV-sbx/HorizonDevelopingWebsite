@@ -1,8 +1,6 @@
 (function () {
   "use strict";
 
-  var SVG_NS = "http://www.w3.org/2000/svg";
-
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -28,6 +26,8 @@
     return a;
   }
 
+  var STATI = { "disponibile": "Disponibile", "in-sviluppo": "In sviluppo", "in-arrivo": "In arrivo" };
+
   /* Composizioni grafiche per i progetti senza screenshot (non sono screenshot) */
   function graficaWorkspace(p) {
     var box = el("div", "grafica grafica-workspace");
@@ -47,36 +47,6 @@
     chips.setAttribute("aria-hidden", "true");
     (p.piattaforme || []).forEach(function (n) { chips.appendChild(el("li", null, n)); });
     box.appendChild(chips);
-    return box;
-  }
-
-  function graficaStrada(p) {
-    var box = el("div", "grafica grafica-strada");
-    box.setAttribute("role", "img");
-    box.setAttribute("aria-label", "Illustrazione: una strada tortuosa su una mappa stilizzata con il titolo " + p.nome);
-    var svg = document.createElementNS(SVG_NS, "svg");
-    svg.setAttribute("viewBox", "0 0 1600 900");
-    svg.setAttribute("preserveAspectRatio", "xMidYMid slice");
-    svg.setAttribute("aria-hidden", "true");
-    var percorso = "M-40 760 C 220 760, 300 560, 520 560 S 760 720, 960 640 S 1200 300, 1400 330 S 1640 220, 1660 200";
-    var griglia = "";
-    for (var x = 0; x <= 1600; x += 80) griglia += "M" + x + " 0V900";
-    for (var y = 0; y <= 900; y += 80) griglia += "M0 " + y + "H1600";
-    [
-      ["path", { d: griglia, stroke: "rgba(255,255,255,0.05)", "stroke-width": "2", fill: "none" }],
-      ["path", { d: "M80 120 C 300 220, 420 80, 640 160 S 1000 60, 1200 140", stroke: "rgba(255,255,255,0.08)", "stroke-width": "14", fill: "none", "stroke-linecap": "round" }],
-      ["path", { d: "M1000 880 C 1100 700, 1300 760, 1500 600", stroke: "rgba(255,255,255,0.08)", "stroke-width": "14", fill: "none", "stroke-linecap": "round" }],
-      ["path", { d: percorso, stroke: "#2a2a2c", "stroke-width": "110", fill: "none", "stroke-linecap": "round" }],
-      ["path", { d: percorso, stroke: "var(--accento)", "stroke-width": "6", fill: "none", "stroke-dasharray": "40 34", "stroke-linecap": "round" }],
-      ["circle", { cx: "1400", cy: "330", r: "18", fill: "var(--accento)" }],
-      ["circle", { cx: "520", cy: "560", r: "12", fill: "#fff", opacity: "0.8" }]
-    ].forEach(function (d) {
-      var n = document.createElementNS(SVG_NS, d[0]);
-      Object.keys(d[1]).forEach(function (k) { n.setAttribute(k, d[1][k]); });
-      svg.appendChild(n);
-    });
-    box.appendChild(svg);
-    box.appendChild(el("span", "strada-titolo", p.nome));
     return box;
   }
 
@@ -128,7 +98,18 @@
     });
     testo.appendChild(links);
 
-    if (p.versione) testo.appendChild(el("p", "versione reveal", "Versione " + p.versione));
+    /* Scheda uniforme: per chi è utile e stato attuale */
+    var scheda = el("dl", "scheda reveal");
+    if (p.perChi) {
+      scheda.appendChild(el("dt", null, "Per chi è"));
+      scheda.appendChild(el("dd", null, p.perChi));
+    }
+    scheda.appendChild(el("dt", null, "Stato"));
+    var stato = STATI[p.stato] || "";
+    if (p.etichetta) stato += " · " + p.etichetta.toLowerCase();
+    if (p.versione) stato += " · versione " + p.versione;
+    scheda.appendChild(el("dd", null, stato));
+    testo.appendChild(scheda);
     if (p.nota) testo.appendChild(el("p", "nota reveal", p.nota));
     sez.appendChild(testo);
 
@@ -138,15 +119,14 @@
       img.src = "assets/img/" + p.immagine;
       img.alt = p.alt || "Screenshot di " + p.nome;
       img.loading = "lazy";
-      img.width = 1600;
-      img.height = p.immagine.indexOf("horizon-os.jpg") === 0 ? 900 : 1000;
+      img.width = p.larghezza || 1600;
+      img.height = p.altezza || (p.immagine.indexOf("horizon-os.jpg") === 0 ? 900 : 1000);
+      if (img.height > img.width) media.classList.add("media-verticale");
       media.appendChild(img);
     } else if (p.grafica === "workspace") {
       media.appendChild(graficaWorkspace(p));
     } else if (p.grafica === "finestra") {
       media.appendChild(graficaFinestra(p));
-    } else {
-      media.appendChild(graficaStrada(p));
     }
     sez.appendChild(media);
 

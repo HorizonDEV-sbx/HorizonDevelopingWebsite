@@ -128,6 +128,8 @@ h1, h2, h3 { text-wrap: balance; }
 .hero-sub { font-size: clamp(22px, 2.8vw, 30px); font-weight: 600; margin: 10px 0 0; }
 .hero-testo { font-size: clamp(17px, 1.8vw, 21px); color: var(--testo-2); max-width: 640px; margin: 18px auto 34px; }
 .hero-azioni { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.hero-email { margin: 22px 0 0; font-size: 15px; color: var(--testo-2); overflow-wrap: anywhere; }
+.hero-email a { color: var(--arancio); }
 
 /* Intestazioni di sezione */
 .intestazione { text-align: center; max-width: 760px; margin: 0 auto; padding: 0 22px; }
@@ -192,6 +194,21 @@ h1, h2, h3 { text-wrap: balance; }
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25);
 }
 .tema-chiaro .progetto-media img { box-shadow: 0 30px 70px rgba(0, 0, 0, 0.12); }
+/* Screenshot da telefono: stretto e centrato */
+.progetto-media.media-verticale img { width: min(340px, 78vw); margin: 0 auto; border-radius: 28px; }
+
+/* Scheda: per chi è utile e stato */
+.scheda {
+  display: grid; grid-template-columns: auto 1fr; gap: 6px 14px;
+  max-width: 560px; margin: 26px auto 0; padding: 16px 20px; border-radius: 16px;
+  text-align: left; font-size: 15px; line-height: 1.4;
+}
+.scheda dt { font-weight: 600; }
+.scheda dd { margin: 0; }
+.tema-scuro .scheda { background: rgba(255, 255, 255, 0.07); }
+.tema-scuro .scheda dd { color: #d2d2d7; }
+.tema-chiaro .scheda { background: var(--chiaro); }
+.tema-chiaro .scheda dd { color: var(--testo-2); }
 
 /* Composizioni grafiche */
 .grafica { position: relative; aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; }
@@ -222,18 +239,6 @@ h1, h2, h3 { text-wrap: balance; }
   background: #fff; color: var(--testo); font-size: 15px; font-weight: 500;
   padding: 8px 16px; border-radius: 980px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
 }
-.grafica-strada { background: #111; display: flex; align-items: center; justify-content: center; }
-.grafica-strada svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.grafica-strada::after {
-  content: ""; position: absolute; inset: 0;
-  background: radial-gradient(120% 90% at 50% 120%, color-mix(in srgb, var(--accento) 45%, transparent), transparent 60%);
-}
-.strada-titolo {
-  position: relative; z-index: 1;
-  font-size: clamp(34px, 8vw, 96px); font-weight: 800; letter-spacing: -0.02em; font-style: italic;
-  color: #fff; text-shadow: 0 6px 40px rgba(0,0,0,.6);
-}
-
 .punti {
   list-style: none; padding: 0; margin: 56px auto 0; max-width: 980px;
   display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px;
@@ -266,6 +271,22 @@ h1, h2, h3 { text-wrap: balance; }
 }
 .card-servizio h3 { font-size: 24px; line-height: 1.2; margin: 0; }
 .card-servizio p { font-size: 17px; color: var(--testo-2); margin: 10px 0 22px; flex: 1; }
+
+.servizi-metodo { margin: 36px 0 0; text-align: center; }
+
+/* Come lavoriamo */
+.metodo {
+  list-style: none; padding: 0; margin: 56px 0 0;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px 28px;
+}
+.metodo-passo { padding-top: 20px; border-top: 1px solid rgba(0, 0, 0, 0.12); }
+.metodo-numero {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; border-radius: 50%; background: #fff1e0; color: var(--arancio);
+  font-weight: 700; font-size: 16px; margin-bottom: 14px;
+}
+.metodo-passo h3 { font-size: 22px; line-height: 1.2; margin: 0; }
+.metodo-passo p { font-size: 17px; color: var(--testo-2); margin: 8px 0 0; }
 
 /* Contatti */
 #contatti { padding-top: 20px; }
@@ -490,3 +511,184 @@ h1, h2, h3 { text-wrap: balance; }
 .pagina-progetto .contatti .occhiello { color: #a5a4ff; }
 .pagina-progetto .contatti .btn-primario { background: #a5a4ff; color: #000; }
 .pagina-progetto .contatti .btn-primario:hover { background: #bdbcff; }
+
+/* Pagine di testo (Privacy) */
+.testo-pagina { max-width: 720px; }
+.testo-pagina h1 { font-size: clamp(40px, 6vw, 64px); line-height: 1.05; letter-spacing: -0.015em; margin: 0; }
+.testo-pagina h2 { font-size: clamp(24px, 3vw, 30px) !important; margin: 48px 0 0 !important; }
+.testo-pagina p, .testo-pagina li { font-size: 17px; color: var(--testo-2); }
+.testo-pagina p { margin: 14px 0 0; }
+.testo-pagina ul { margin: 14px 0 0; padding-left: 22px; }
+.testo-pagina li { margin: 6px 0; }
+.testo-pagina a { color: var(--arancio); }
+.testo-pagina code { font-size: 15px; color: var(--testo); }
+
+/* Pagina 404 */
+.hero-404 { min-height: calc(70vh - var(--altezza-nav)); }
+.hero-404 h1 { font-size: clamp(40px, 6vw, 64px); }
+
+/* Horizon For The Games: pagina dello studio */
+.studio-hero {
+  margin: 12px 12px 0; padding: 120px 22px 0; border-radius: 28px; overflow: hidden;
+  text-align: center; color: #f5f5f7;
+  background:
+    radial-gradient(80% 60% at 50% 100%, rgba(255, 138, 80, 0.42), transparent 70%),
+    radial-gradient(50% 40% at 15% 10%, rgba(94, 92, 230, 0.22), transparent 70%),
+    repeating-linear-gradient(90deg, transparent 0 46px, rgba(255,255,255,.035) 46px 48px),
+    repeating-linear-gradient(0deg, transparent 0 46px, rgba(255,255,255,.035) 46px 48px),
+    #000;
+}
+.studio-hero .occhiello { color: var(--arancio-chiaro); }
+.studio-hero h1 {
+  font-size: clamp(48px, 9vw, 112px); line-height: 1; letter-spacing: -0.025em; font-weight: 800; margin: 0; color: #fff;
+}
+.studio-sub { font-size: clamp(22px, 3vw, 32px); font-weight: 600; margin: 14px 0 0; color: #fff; }
+.studio-hero .hero-testo { color: var(--testo-scuro-2); max-width: 680px; }
+.studio-hero .hero-azioni { padding-bottom: 80px; }
+.studio-mosaico {
+  list-style: none; margin: 0 auto; padding: 0 0 70px; max-width: 920px;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 18px;
+}
+.mosaico-icona {
+  position: relative; display: block; width: clamp(64px, 9vw, 96px); aspect-ratio: 1;
+  border-radius: 22%; overflow: hidden; background: #1c1c1e;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+.studio-mosaico li:nth-child(odd) .mosaico-icona { transform: translateY(14px); }
+
+/* Icone con iniziale di riserva */
+.mosaico-icona, .card-game-icona, .evidenza-icona { position: relative; display: block; flex: none; }
+.icona-iniziale {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  font-weight: 800; color: #fff; font-size: 40%;
+  background: linear-gradient(135deg, #c2410c, #5e5ce6);
+}
+.card-game-icona .icona-iniziale { font-size: 24px; }
+.mosaico-icona .icona-iniziale { font-size: clamp(26px, 3.6vw, 38px); }
+.mosaico-icona img, .card-game-icona img, .evidenza-icona img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+}
+.card-game-icona { overflow: hidden; }
+
+.studio-sezione { padding-top: 90px; padding-bottom: 0; }
+.studio-sezione:last-of-type { padding-bottom: 110px; }
+
+/* In evidenza */
+.evidenza {
+  display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 56px; align-items: center;
+  background: radial-gradient(70% 90% at 0% 50%, rgba(94, 92, 230, 0.35), transparent 70%), #000;
+  color: #f5f5f7; border-radius: 28px; padding: 64px;
+}
+.evidenza-icona {
+  width: 100%; aspect-ratio: 1; border-radius: 22%; overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.1);
+}
+.evidenza-icona .icona-iniziale { font-size: 120px; }
+.evidenza .occhiello { color: var(--arancio-chiaro); }
+.evidenza h3 { font-size: clamp(36px, 5vw, 56px); line-height: 1.05; letter-spacing: -0.015em; margin: 0; color: #fff; }
+.evidenza-desc { font-size: 21px; line-height: 1.4; color: #d2d2d7; margin: 16px 0 0; }
+.evidenza-meta { font-size: 15px; color: var(--testo-scuro-2); margin: 14px 0 0; }
+.evidenza-azioni { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+
+/* Cosa creiamo */
+.studio-categorie {
+  list-style: none; padding: 0; margin: 48px 0 0;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px;
+}
+.card-categoria {
+  background: var(--bianco); border-radius: 24px; padding: 32px 28px 28px;
+  display: flex; flex-direction: column; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+.card-categoria h3 { font-size: 26px; margin: 0; }
+.card-categoria > p { font-size: 17px; color: var(--testo-2); margin: 10px 0 0; }
+.categoria-nomi { list-style: none; padding: 0; margin: 18px 0 22px; flex: 1; font-size: 15px; font-weight: 500; }
+.categoria-nomi li { padding: 8px 0; border-top: 1px solid rgba(0, 0, 0, 0.08); }
+
+/* Catalogo */
+.studio-filtri { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 32px 0 0; }
+.filtro {
+  font: inherit; font-size: 15px; font-weight: 500; cursor: pointer;
+  padding: 8px 18px; border-radius: 980px; border: 1px solid rgba(0, 0, 0, 0.15);
+  background: var(--bianco); color: var(--testo); transition: background .2s, color .2s;
+}
+.filtro:hover { border-color: var(--arancio); }
+.filtro[aria-pressed="true"] { background: var(--testo); border-color: var(--testo); color: #fff; }
+.studio-filtri + .games-griglia { margin-top: 32px; }
+.card-game[hidden] { display: none; }
+.card-game-etichette { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+.card-game-made {
+  margin: 0; padding: 4px 10px; border-radius: 980px; font-size: 12px; font-weight: 600;
+  color: #1d1d1f; background: var(--chiaro); border: 1px solid rgba(0, 0, 0, 0.1);
+}
+.card-game-assistenza { margin-top: 16px; font-size: 14px; color: var(--testo-2); }
+.card-game-assistenza:hover { color: var(--arancio); }
+
+/* Dove trovarci */
+.studio-piattaforme {
+  list-style: none; padding: 0; margin: 48px 0 0;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;
+}
+.card-piattaforma { background: var(--bianco); border-radius: 24px; padding: 34px 30px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04); }
+.card-piattaforma h3 { font-size: 26px; margin: 0; }
+.card-piattaforma p { font-size: 17px; color: var(--testo-2); margin: 10px 0 20px; }
+
+/* Assistenza (informazione secondaria) */
+.studio-assistenza {
+  max-width: 1080px; margin: 0 auto; background: var(--bianco); border-radius: 24px; padding: 40px;
+  display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 40px; align-items: start;
+}
+.studio-assistenza h2 { font-size: clamp(26px, 3vw, 34px) !important; }
+.studio-assistenza-testo p { font-size: 17px; color: var(--testo-2); margin: 12px 0 0; }
+.studio-assistenza-testo a:not(.btn) { color: var(--arancio); }
+.studio-assistenza-azioni { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: 22px !important; overflow-wrap: anywhere; }
+.studio-assistenza-info { background: var(--chiaro); border-radius: 18px; padding: 18px 22px; }
+.studio-assistenza-info summary { cursor: pointer; font-weight: 600; font-size: 17px; }
+.studio-assistenza-info ol { margin: 14px 0 0; padding-left: 22px; color: var(--testo-2); font-size: 16px; line-height: 1.6; }
+
+@media (max-width: 760px) {
+  .studio-hero { margin: 8px 8px 0; padding-top: 80px; border-radius: 20px; }
+  .studio-hero .hero-azioni { padding-bottom: 56px; }
+  .studio-mosaico { gap: 12px; padding-bottom: 50px; }
+  .evidenza { grid-template-columns: 1fr; gap: 32px; padding: 36px 24px; border-radius: 20px; text-align: center; }
+  .evidenza-icona { max-width: 220px; margin: 0 auto; }
+  .evidenza-azioni { justify-content: center; }
+  .studio-sezione { padding-top: 70px; }
+  .studio-assistenza { grid-template-columns: 1fr; padding: 28px 22px; gap: 24px; }
+}
+.studio-assistenza-testo .occhiello { color: var(--arancio); margin: 0 0 10px; }
+#supporto.studio-sezione { padding-top: 56px; }
+
+/* Giochi dello studio */
+.gioco {
+  display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px; align-items: center;
+  margin-top: 48px; padding: 64px; border-radius: 28px; overflow: hidden;
+  background: radial-gradient(80% 80% at 100% 100%, rgba(255, 107, 61, 0.35), transparent 70%), #000; color: #f5f5f7;
+}
+.gioco + .gioco { margin-top: 20px; }
+.gioco-gpunpack { background: radial-gradient(80% 80% at 100% 0%, rgba(94, 92, 230, 0.45), transparent 70%), #0b0b10; }
+.gioco h3 { font-size: clamp(40px, 6vw, 64px); line-height: 1.04; letter-spacing: -0.015em; margin: 0; color: #fff; }
+.gioco-stato {
+  display: inline-block; margin: 0 0 14px; padding: 4px 12px; border-radius: 980px;
+  font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+  color: #000; background: #ff8a50;
+}
+.gioco-stato-sviluppo { color: #fff; background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(255, 255, 255, 0.25); }
+.gioco-frase { font-size: clamp(21px, 2.6vw, 26px); font-weight: 500; line-height: 1.2; margin: 10px 0 0; color: #fff; }
+.gioco-desc { font-size: 18px; line-height: 1.5; color: #d2d2d7; margin: 16px 0 0; }
+.gioco-meta { font-size: 15px; color: var(--testo-scuro-2); margin: 14px 0 0; }
+.gioco-azioni { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; margin-top: 28px; }
+.gioco .link-freccia { color: #ff8a50; }
+.gioco-media img { width: min(300px, 100%); height: auto; margin: 0 auto; border-radius: 28px; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6); }
+.gioco-media-vr {
+  aspect-ratio: 4 / 3; border-radius: 24px; display: flex; align-items: center; justify-content: center;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 38px, rgba(255,255,255,.05) 38px 40px),
+    repeating-linear-gradient(0deg, transparent 0 38px, rgba(255,255,255,.05) 38px 40px),
+    radial-gradient(60% 60% at 50% 50%, rgba(94, 92, 230, 0.5), transparent 75%);
+}
+.vr-sigla { font-size: clamp(72px, 12vw, 140px); font-weight: 800; letter-spacing: -0.03em; color: rgba(255, 255, 255, 0.92); }
+@media (max-width: 760px) {
+  .gioco { grid-template-columns: 1fr; gap: 32px; padding: 40px 24px; border-radius: 20px; text-align: center; }
+  .gioco-azioni { justify-content: center; }
+  .gioco-media img { width: min(260px, 78vw); }
+}

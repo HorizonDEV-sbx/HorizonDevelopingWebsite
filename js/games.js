@@ -18,10 +18,13 @@
  * loader:      es. "Iris", "OptiFine", "Fabric", "NeoForge" (facoltativo)
  * curseforge:  link alla pagina su CurseForge (facoltativo)
  * modrinth:    link alla pagina su Modrinth (facoltativo)
+ * inEvidenza:  true per mostrarlo in grande in cima alla pagina (uno solo; se nessuno lo ha,
+ *              compare il progetto Made by Horizon pubblicato più di recente)
  */
 window.GAMES = [
   {
     nome: "Nebula: Unbound",
+    inEvidenza: true,
     descrizione: "Shader pack cinematografico e fisicamente realistico, con path tracing, aurora boreale e uno spazio profondo nell'End.",
     loader: "Iris, Oculus",
     versioni: "1.20 – 26.4",

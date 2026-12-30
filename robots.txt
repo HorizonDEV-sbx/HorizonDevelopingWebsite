@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://horizondev-sbx.github.io/HorizonDevelopingWebsite/sitemap.xml

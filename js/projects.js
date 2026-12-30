@@ -10,8 +10,11 @@
  * tema:      "scuro" o "chiaro" (sfondo della sezione)
  * accento:   colore dei link della sezione
  * immagine:  screenshot reale in assets/img/ (facoltativo) con il suo testo "alt"
+ * larghezza, altezza: dimensioni in pixel dello screenshot (facoltative, se diverse da 1600×1000);
+ *            uno screenshot più alto che largo (da telefono) viene mostrato stretto e centrato
  * grafica:   composizione grafica da usare quando manca uno screenshot
- *            ("workspace", "strada" o "finestra"); non rappresenta l'interfaccia del prodotto
+ *            ("workspace" o "finestra"); non rappresenta l'interfaccia del prodotto
+ * perChi:    a chi è utile il progetto, in una frase che inizia con "Chi" (mostrata nella scheda insieme allo stato)
  * etichetta: parola facoltativa mostrata sopra il nome (es. "Sperimentale")
  * nota:      testo piccolo facoltativo sotto i link
  */
@@ -28,6 +31,7 @@ window.PROGETTI = [
       "App Store, aggiornamenti firmati, Cassaforte e VR Station.",
     ],
     versione: "0.3.3",
+    perChi: "Chi gioca su PC e vuole un sistema leggero; con la variante Workstation, anche chi ci lavora.",
     stato: "disponibile",
     url: "https://horizondev-sbx.github.io/Horizon-OS/",
     tema: "scuro",
@@ -51,6 +55,7 @@ window.PROGETTI = [
       "Horizon Kinect e Horizon Account integrati.",
       "Aggiornamenti firmati come sul PC.",
     ],
+    perChi: "Chi ha un Lenovo Tab M10 FHD Plus e vuole provare Horizon OS sul tablet.",
     stato: "in-sviluppo",
     url: "https://github.com/HorizonDEV-sbx/Horizon-OS-Tablet",
     tema: "chiaro",
@@ -74,6 +79,7 @@ window.PROGETTI = [
       "Si aggiorna da sola.",
     ],
     versione: "0.2.8",
+    perChi: "Chi usa un PC con Horizon OS e vuole un secondo schermo con i dispositivi che ha già.",
     stato: "disponibile",
     url: "https://github.com/HorizonDEV-sbx/Horizon-Kinect",
     tema: "scuro",
@@ -95,6 +101,7 @@ window.PROGETTI = [
       "Profili di azioni personalizzabili.",
       "Richieste firmate, anche fuori casa.",
     ],
+    perChi: "Chi usa un PC con Horizon OS e vuole comandarlo dal telefono o dallo smartwatch.",
     stato: "disponibile",
     url: "https://github.com/HorizonDEV-sbx/Horizon-Workspace",
     tema: "chiaro",
@@ -117,11 +124,15 @@ window.PROGETTI = [
       "Android e iPhone, gratis e senza pubblicità.",
       "Fatto con Godot e OpenStreetMap.",
     ],
+    perChi: "Chi ama i giochi di corse e vuole guidare su strade vere, da telefono, PC o Mac.",
     stato: "disponibile",
     url: "https://github.com/HorizonDEV-sbx/open-street-gp",
     tema: "scuro",
     accento: "#ff6b3d",
-    grafica: "strada",
+    immagine: "open-street-gp.jpg",
+    larghezza: 540,
+    altezza: 960,
+    alt: "Una gara di Open Street GP a Roma: l'auto blu del giocatore in terza posizione su una strada lastricata, con la classifica a sinistra e la mappa del circuito in alto a destra",
     link: [
       { testo: "Scarica l'ultima versione", url: "https://github.com/HorizonDEV-sbx/open-street-gp/releases/latest" },
     ],
@@ -137,6 +148,7 @@ window.PROGETTI = [
       "D3DMetal, DXMT o DXVK, con impostazioni per ogni gioco.",
       "Le cartelle del Mac restano fuori dall'ambiente Windows.",
     ],
+    perChi: "Chi ha un Mac con Apple Silicon e possiede giochi Steam per Windows.",
     stato: "in-sviluppo",
     url: "stranslator.html",
     tema: "chiaro",
