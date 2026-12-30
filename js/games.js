@@ -65,4 +65,4 @@ window.GAMES = [
 ];
 
 /* Indirizzo a cui arrivano le richieste di supporto */
-window.GAMES_EMAIL = "horizon.developingitalia@protonmail.com";
+window.GAMES_EMAIL = "horizon.forthegames@protonmail.com";

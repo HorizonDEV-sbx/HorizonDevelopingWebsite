@@ -57,6 +57,8 @@ games.html          pagina dello studio videogame Horizon For The Games e dei su
 games-non-supportati.html  progetti non certificati Made by Horizon, senza supporto
 stranslator.html    pagina dedicata a STranslator
 privacy.html        cosa carica il sito e quali dati arrivano a terzi
+gpunpack-privacy.html  privacy di GPUnpack (in inglese, indirizzo da usare nello store)
+gpunpack-terms.html    termini d'uso di GPUnpack (in inglese)
 404.html            pagina mostrata da GitHub Pages per gli indirizzi inesistenti
 sitemap.xml         elenco delle pagine per i motori di ricerca
 robots.txt          regole per i motori di ricerca
@@ -94,8 +96,13 @@ I commenti in cima al file descrivono tutti i campi.
 
 ## Email di contatto
 
-L'indirizzo è in `index.html`, `games.html` e `privacy.html` (cerca `mailto:`)
-e in `js/games.js` (`GAMES_EMAIL`). Per cambiarlo sostituiscilo in tutti questi punti.
+Gli indirizzi sono due (cerca `mailto:`):
+
+- contatti generali di Horizon Developing: `index.html` e `privacy.html`;
+- Horizon For The Games, assistenza e documenti di GPUnpack: `games.html`, `privacy.html`,
+  `gpunpack-privacy.html`, `gpunpack-terms.html` e `js/games.js` (`GAMES_EMAIL`).
+
+Per cambiarne uno sostituiscilo in tutti i suoi punti.
 I pulsanti "Parliamone"/"Scrivici" della homepage aprono un'email con oggetto
 "Nuovo progetto — Horizon Developing" e tre righe guida già compilate.
 

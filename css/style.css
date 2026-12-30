@@ -521,6 +521,7 @@ h1, h2, h3 { text-wrap: balance; }
 .testo-pagina ul { margin: 14px 0 0; padding-left: 22px; }
 .testo-pagina li { margin: 6px 0; }
 .testo-pagina a { color: var(--arancio); }
+.testo-pagina .testo-pagina-altri { margin-top: 56px; }
 .testo-pagina code { font-size: 15px; color: var(--testo); }
 
 /* Pagina 404 */
