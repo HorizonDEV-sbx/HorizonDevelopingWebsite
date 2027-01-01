@@ -57,6 +57,8 @@ games.html          pagina dello studio videogame Horizon For The Games e dei su
 games-non-supportati.html  progetti non certificati Made by Horizon, senza supporto
 stranslator.html    pagina dedicata a STranslator
 privacy.html        cosa carica il sito e quali dati arrivano a terzi
+licenza-made-by-horizon.html  licenza dei prodotti Made by Horizon non open source
+made-by-horizon-license.html  la stessa licenza in inglese
 gpunpack-privacy.html  privacy di GPUnpack (in inglese, indirizzo da usare nello store)
 gpunpack-terms.html    termini d'uso di GPUnpack (in inglese)
 404.html            pagina mostrata da GitHub Pages per gli indirizzi inesistenti

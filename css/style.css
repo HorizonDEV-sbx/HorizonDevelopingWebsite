@@ -706,3 +706,17 @@ h1, h2, h3 { text-wrap: balance; }
 @media (max-width: 760px) {
   .arts { grid-template-columns: 1fr; gap: 28px; padding: 40px 24px 28px; border-radius: 20px; text-align: center; }
 }
+
+/* Licenza Made by Horizon */
+.licenza-apertura {
+  max-width: 1080px; margin: 0 auto 24px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center; border-radius: 28px; overflow: hidden; background: #ffbd59; /* stesso fondo del logo */
+}
+.licenza-apertura-testo { padding: 48px 0 48px 64px; }
+.licenza-apertura h1 { font-size: clamp(40px, 6vw, 72px); line-height: 1.05; letter-spacing: -0.015em; margin: 0; }
+.licenza-apertura .occhiello, .licenza-apertura .testo-grande { color: var(--testo); }
+.licenza-logo { display: block; width: 100%; height: auto; }
+@media (max-width: 760px) {
+  .licenza-apertura { grid-template-columns: 1fr; border-radius: 20px; text-align: center; }
+  .licenza-apertura-testo { padding: 40px 24px 0; }
+}
