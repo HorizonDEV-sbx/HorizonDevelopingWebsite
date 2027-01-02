@@ -44,7 +44,8 @@ l'assistenza via email per i progetti certificati Made by Horizon.
 
 I progetti non certificati **Made by Horizon** sono segnati in [`js/games.js`](js/games.js) con
 `supportato: false`: al posto di "Chiedi supporto" mostrano "Supporto non disponibile" e compaiono nella
-pagina [`games-non-supportati.html`](games-non-supportati.html).
+pagina [`games-non-supportati.html`](games-non-supportati.html). Anche il gioco Open Street GP non è certificato:
+è scritto direttamente in quella pagina, in `games.html`, in `horizon-arts.html` e in `js/projects.js`.
 
 I progetti nuovi appaiono con la descrizione originale della piattaforma. Per tradurla in italiano
 aggiungi il progetto in [`js/games.js`](js/games.js) con lo stesso nome.

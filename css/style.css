@@ -677,6 +677,8 @@ h1, h2, h3 { text-wrap: balance; }
 .gioco-frase { font-size: clamp(21px, 2.6vw, 26px); font-weight: 500; line-height: 1.2; margin: 10px 0 0; color: #fff; }
 .gioco-desc { font-size: 18px; line-height: 1.5; color: #d2d2d7; margin: 16px 0 0; }
 .gioco-meta { font-size: 15px; color: var(--testo-scuro-2); margin: 14px 0 0; }
+.gioco-certificazione { font-size: 14px; color: #a1a1a6; margin: 20px 0 0; }
+.gioco-certificazione a { color: inherit; text-decoration: underline; }
 .gioco-azioni { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; margin-top: 28px; }
 .gioco .link-freccia { color: #ff8a50; }
 .gioco-media img { width: min(300px, 100%); height: auto; margin: 0 auto; border-radius: 28px; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6); }

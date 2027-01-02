@@ -125,6 +125,7 @@ window.PROGETTI = [
       "Fatto con Godot e OpenStreetMap.",
     ],
     perChi: "Chi ama i giochi di corse e vuole guidare su strade vere, da telefono, PC o Mac.",
+    nota: "Non è certificato Made by Horizon e non ha assistenza via email.",
     stato: "disponibile",
     url: "https://github.com/HorizonDEV-sbx/open-street-gp",
     tema: "scuro",
