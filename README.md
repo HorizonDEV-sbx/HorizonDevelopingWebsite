@@ -3,7 +3,7 @@
 Horizon Developing sviluppa applicazioni e strumenti digitali con un doppio obiettivo:
 
 - **servizi per clienti**: applicazioni web, strumenti di produttività, prototipi e prodotti digitali;
-- **progetti open source**: software pubblicato apertamente su GitHub per sperimentare, imparare e condividere.
+- **progetti Horizon**: software pubblicato su GitHub per sperimentare, imparare e condividere.
 
 Questo repository contiene il sito vetrina, pubblicato con GitHub Pages:
 <https://horizondev-sbx.github.io/HorizonDevelopingWebsite/>
@@ -57,14 +57,14 @@ games.html          pagina dello studio videogame Horizon For The Games e dei su
 games-non-supportati.html  progetti non certificati Made by Horizon, senza supporto
 stranslator.html    pagina dedicata a STranslator
 privacy.html        cosa carica il sito e quali dati arrivano a terzi
-licenza-made-by-horizon.html  licenza MBHD dei prodotti Made by Horizon non open source
+licenza-made-by-horizon.html  licenza MBHD dei prodotti Made by Horizon
 made-by-horizon-license.html  la stessa licenza in inglese
 gpunpack-privacy.html  privacy di GPUnpack (in inglese, indirizzo da usare nello store)
 gpunpack-terms.html    termini d'uso di GPUnpack (in inglese)
 404.html            pagina mostrata da GitHub Pages per gli indirizzi inesistenti
 sitemap.xml         elenco delle pagine per i motori di ricerca
 robots.txt          regole per i motori di ricerca
-LICENSE             testo della licenza GNU GPL-3.0
+LICENSE             testo della licenza Made by Horizon (MBHD)
 css/style.css       stile
 js/projects.js      elenco dei progetti (l'unico file da toccare per i progetti)
 js/games-dati.js    elenco di shader e mod (generato in automatico, non modificarlo)
@@ -124,7 +124,7 @@ Ogni commit su `main` aggiorna il sito in un paio di minuti
 
 ## Licenza
 
-Il codice di questo sito è distribuito con licenza **GNU General Public License v3.0**:
+Questo sito segue la licenza **Made by Horizon (MBHD)**:
 vedi il file [`LICENSE`](LICENSE).
 
 Ogni progetto presentato ha la propria licenza, indicata nel suo repository. Le icone di shader e mod
