@@ -687,7 +687,7 @@ h1, h2, h3 { text-wrap: balance; }
     repeating-linear-gradient(0deg, transparent 0 38px, rgba(255,255,255,.05) 38px 40px),
     radial-gradient(60% 60% at 50% 50%, rgba(94, 92, 230, 0.5), transparent 75%);
 }
-.gioco-media-vr img { width: 180px; height: 180px; border-radius: 40px; }
+.gioco-media.gioco-media-vr img { width: 180px; height: 180px; border-radius: 40px; }
 @media (max-width: 760px) {
   .gioco { grid-template-columns: 1fr; gap: 32px; padding: 40px 24px; border-radius: 20px; text-align: center; }
   .gioco-azioni { justify-content: center; }
