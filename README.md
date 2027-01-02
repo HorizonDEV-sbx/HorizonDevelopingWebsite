@@ -54,6 +54,7 @@ aggiungi il progetto in [`js/games.js`](js/games.js) con lo stesso nome.
 ```
 index.html          homepage: apertura, progetti, For The Games, chi siamo, servizi, come lavoriamo, contatti
 games.html          pagina dello studio videogame Horizon For The Games e dei suoi progetti
+horizon-arts.html   pagina di Horizon Arts, la divisione editoriale dello studio
 games-non-supportati.html  progetti non certificati Made by Horizon, senza supporto
 stranslator.html    pagina dedicata a STranslator
 privacy.html        cosa carica il sito e quali dati arrivano a terzi
